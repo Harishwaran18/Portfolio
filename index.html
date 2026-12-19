@@ -121,6 +121,12 @@ body.dark .skill .tag{background:#16263f;color:var(--muted)}
 #topBtn{position:fixed;right:22px;bottom:22px;width:46px;height:46px;border-radius:50%;border:none;background:var(--orange);color:#1a1002;font-size:1.2rem;font-weight:900;cursor:pointer;box-shadow:0 10px 24px rgba(0,0,0,.25);display:none;z-index:20}
 .progress{position:fixed;top:0;left:0;height:3px;background:var(--orange);width:0;z-index:30}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+
+.contact-form{background:#fff;border:1px solid var(--line);border-radius:18px;padding:30px;margin-top:26px;text-align:left}
+body.dark .contact-form{background:#101a2e}
+.contact-form label{font-weight:700;font-size:.92rem;display:block;margin:16px 0 6px}
+.contact-form input,.contact-form textarea{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:9px;font:inherit;background:transparent;color:var(--ink)}
+.contact-form button{margin-top:20px}
 </style>
 </head>
 <body>
@@ -225,6 +231,28 @@ body.dark .skill .tag{background:#16263f;color:var(--muted)}
     <div class="award"><h3>NSS Volunteer &amp; Coordinator</h3><p>Blood drives, outreach programs and symposium coordination.</p></div>
   </div>
 </section>
+
+
+<section class="reveal" id="contact-form">
+  <div class="sec-head"><span class="no">05</span><h2>Contact Me</h2></div>
+  <p class="sub">Have a role, internship or project in mind? Send a message — it opens in your email app, addressed to me.</p>
+  <form class="contact-form" onsubmit="sendMail(event)">
+    <label for="cf-name">Your name</label>
+    <input id="cf-name" required placeholder="Your name">
+    <label for="cf-subject">Subject</label>
+    <input id="cf-subject" required placeholder="Internship / role / project enquiry">
+    <label for="cf-msg">Message</label>
+    <textarea id="cf-msg" rows="5" required placeholder="Hi Harishwaran, ..."></textarea>
+    <button class="btn primary" type="submit">Send Message ✉️</button>
+  </form>
+</section>
+<script>
+function sendMail(e){e.preventDefault();
+const n=document.getElementById('cf-name').value,s=document.getElementById('cf-subject').value,m=document.getElementById('cf-msg').value;
+location.href='mailto:harishwaran1826@gmail.com?subject='+encodeURIComponent(s)+'&body='+encodeURIComponent(m+'
+
+— '+n);}
+</script>
 
 <div class="contact reveal">
   <h2>Let's build something that moves safely.</h2>
