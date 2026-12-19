@@ -127,6 +127,15 @@ body.dark .contact-form{background:#101a2e}
 .contact-form label{font-weight:700;font-size:.92rem;display:block;margin:16px 0 6px}
 .contact-form input,.contact-form textarea{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:9px;font:inherit;background:transparent;color:var(--ink)}
 .contact-form button{margin-top:20px}
+
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+.gallery figure{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+body.dark .gallery figure{background:#101a2e}
+.gallery img{width:100%;height:320px;object-fit:cover;display:block}
+.gallery figcaption{padding:16px 20px;color:var(--muted);font-size:.94rem}
+.gallery figcaption strong{color:var(--ink);display:block;margin-bottom:4px}
+.expo-caption{font-family:Georgia,serif;font-style:italic;font-size:1.25rem;color:var(--navy);max-width:760px;margin-bottom:14px}
+body.dark .expo-caption{color:#e8eef7}
 </style>
 </head>
 <body>
@@ -234,8 +243,21 @@ body.dark .contact-form{background:#101a2e}
 </section>
 
 
+
+<section class="reveal" id="expo">
+  <div class="sec-head"><span class="no">05</span><h2>Project Expo</h2></div>
+  <p class="expo-caption">"🤖 It listens. It speaks. It moves — no internet needed."</p>
+  <p class="sub">Our offline voice-controlled robot at the <strong>CARE Open House Expo 2026</strong>. Speak a command and the robot recognises it fully offline with Vosk speech recognition, replies out loud with pyttsx3, and moves through an Arduino over serial — no cloud, no API keys. <a href="https://github.com/Harishwaran18/NLP-for-Robotics">View the NLP for Robotics repository ↗</a></p>
+  <div class="gallery">
+    <figure><img src="expo-robot-1.jpg" alt="Harishwaran and team with the ECE voice-controlled robot and faculty at CARE College project expo" loading="lazy"><figcaption><strong>Team ECE with our robot</strong>Presenting the voice-controlled expo robot with our faculty at CARE College of Engineering.</figcaption></figure>
+    <figure><img src="expo-robot-2.jpg" alt="Student team standing with the white ECE robot at the project expo" loading="lazy"><figcaption><strong>Built by us, from scratch</strong>The team behind the robot — chassis, wiring, Arduino control and the offline NLP brain.</figcaption></figure>
+    <figure><img src="expo-robot-3.jpg" alt="Full team and faculty group photo with the ECE robot at the expo" loading="lazy"><figcaption><strong>Expo day, full squad</strong>Students and faculty together after the demonstration — the robot greeted visitors by voice.</figcaption></figure>
+  </div>
+  <div class="tags" style="margin-top:22px"><span class="tag">Python</span><span class="tag">Vosk Offline STT</span><span class="tag">pyttsx3</span><span class="tag">Arduino</span><span class="tag">NLP</span><span class="tag">Robotics</span></div>
+</section>
+
 <section class="reveal" id="contact-form">
-  <div class="sec-head"><span class="no">05</span><h2>Contact Me</h2></div>
+  <div class="sec-head"><span class="no">06</span><h2>Contact Me</h2></div>
   <p class="sub">Have a role, internship or project in mind? Send a message — it opens in your email app, addressed to me.</p>
   <form class="contact-form" onsubmit="sendMail(event)">
     <label for="cf-name">Your name</label>
