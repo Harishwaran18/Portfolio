@@ -35,8 +35,8 @@ header:before{content:"";display:block;height:2px;background:var(--accent)}
 .badge .dot{width:9px;height:9px;border-radius:50%!important;background:var(--green)}
 .badge img{width:30px;height:30px;border-radius:50%!important;object-fit:cover}
 .brand img{width:36px;height:36px;object-fit:cover}
-.about-photo{width:100%;height:340px;object-fit:cover;object-position:top;display:block;margin-bottom:20px;filter:grayscale(15%)}
-.portrait{width:100%;max-height:560px;object-fit:cover;object-position:top;border:1px solid var(--line);display:block;margin-top:26px}
+.about-photo{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:center 18%;display:block;margin-bottom:20px;filter:grayscale(15%)}
+.portrait{width:min(520px,100%);height:auto;object-fit:contain;border:1px solid var(--line);display:block;margin:30px auto 0}
 h1{font-family:Georgia,"Times New Roman",serif;font-weight:500;font-size:clamp(3rem,7.6vw,6.2rem);line-height:1.0;letter-spacing:-.015em;position:relative}
 h1 em{font-style:italic;color:var(--ink)}
 .lead{font-size:1.18rem;color:var(--muted);max-width:740px;margin:30px auto 0;position:relative}
@@ -142,7 +142,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 0;color:#62626b;font-size
 
 .ascii-wrap{position:relative;border:1px solid var(--line);background:#07070a;padding:34px 20px;overflow:hidden;text-align:center}
 .ascii-wrap:before{content:"";position:absolute;inset:0;background:radial-gradient(560px 360px at 50% 40%,rgba(46,61,255,.18),transparent 70%)}
-.ascii{font-family:ui-monospace,Consolas,monospace;font-size:7.5px;line-height:1.05;letter-spacing:1px;color:#b9b9c2;white-space:pre;display:inline-block;text-align:left;position:relative}
+.ascii{font-family:ui-monospace,Consolas,monospace;font-size:9px;line-height:1.02;letter-spacing:1.5px;color:#e6e6ee;text-shadow:0 0 6px rgba(77,92,255,.55);white-space:pre;display:inline-block;text-align:left;position:relative}
 .hotspot{position:absolute;width:22px;height:22px;border:2px solid #10d9a3;border-radius:50%!important;cursor:pointer;background:rgba(16,217,163,.12)}
 .hotspot:after{content:"";position:absolute;inset:6px;background:#10d9a3;border-radius:50%!important}
 .hotspot span{position:absolute;left:30px;top:-4px;white-space:nowrap;font-family:ui-monospace,Consolas,monospace;font-size:.78rem;color:#d7d7de;background:rgba(7,7,10,.85);border:1px solid var(--line);padding:5px 10px;opacity:0;transition:opacity .2s;pointer-events:none}
@@ -175,7 +175,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 0;color:#62626b;font-size
 <div class="stat"><b>7.85</b><span>CGPA / 10</span></div>
 </div>
 <p class="manifesto">Most student projects look great in a demo and break on real hardware. I build the other kind: perception with tracking, braking logic with rolling counters and CRC checks, voice control that works with no internet — for vehicles, robots and health. If your team needs engineering that works when nobody's watching, let's <em>build it together</em>.</p>
-<div class="pills"><span>/ always thinking in systems</span><span>/ sees every sensor as a signal to verify</span><span>/ speaks in GitHub links</span></div>
+<div class="pills"><span>/ always thinking in systems</span><span>/ sees every sensor as a signal to verify</span><span>/ speaks in GitHub links</span><span>/ 🟢 NVIDIA Developer Program member</span></div>
 </div>
 <div class="marquee"><div><span>EMBEDDED</span><span class="fill">ADAS ✦</span><span>ROS 2</span><span class="fill">LiDAR ✦</span><span>STM32</span><span class="fill">ROBOTICS ✦</span><span>EMBEDDED</span><span class="fill">ADAS ✦</span><span>ROS 2</span><span class="fill">LiDAR ✦</span><span>STM32</span><span class="fill">ROBOTICS ✦</span></div></div>
 
@@ -184,66 +184,63 @@ footer{border-top:1px solid var(--line);padding:34px 0 0;color:#62626b;font-size
 <h2>Tap the markers on <em>my portrait</em></h2>
 <p class="sub">Rendered in pure ASCII from my own photo — hover or tap a marker.</p>
 <div class="ascii-wrap">
-<pre class="ascii" aria-label="ASCII art portrait of Harishwaran B">                  ...-+++===-.. .::-:.:. ..--:::::-:-:-::--:----+*++++++++++++++++++++=+
-                    .-=+==--.    ..:...   .::::..:::..::::::::-=++++++++++++++=====+++==
-                    .=====-:.   ...:...  .::-:..::::::::.:::-:=++++++++=+=+==+====++====
-                    :=====-.    ..:...   :-::::-:::::::::::::-+++++++++=+==+============
-                    -=====:     .:-...  :--:::--:::::::-::::-+++=+++++++++====-=========
-                   .=====-.     .::..  .:-::::::::::::-:-::-=+++++++==++======-=========
-                   :=====-.    ..:... ..-::.:::::::::--::--=++=++====++=======-=========
-                   -=====:    ..-:..  ..-:...:::::::::-::--+++======+=+===========--====
-                  .-====-.    ..-... ..:::...::::::::::::-+++++++=====++=======-==--==--
-                  .====-:     .::..  ..::...:::-:::::::::-++++++==============--===-----
-                  :===--: .  ..:... ..:::...:::::::::::::==+*+++======-====--=--====----
-                  -====-.    ..:..  ...::..:::::::::.::-=+==++++++++==---------==-------
-                 .====-:    ..:... ...::...::::::::::::=+++++++=-------====-------------
-                 :====-:    .:-..  ..:...::::::::.::::-++++==+===----:--==-=====--------
-                 -===--.   ..-:.. :-===-:::--::::::::-=+++===+=============+==++++==---:
-                .-===-: .  .:-..:-----=*#*=---:+*+==+**#**+++=======--===------=====---
-                :====-:    .::..-:--=+++*##+--+######**#######*=====--=====------------:
-                -====-.   .....:=**###****#***######***###########*#*=-=+==-------------
-               .-===-:    ..:-+++*########***##################**####*=-=-=--=----::::--
-               :====-.    ::-==++*##################%##########***####*+=---------------
-               -====: ....-++==+*########%%%%%%#%%%%%%###%%%%############*+-------------
-              .-+=-:  .:--=+*++**########%%%%%%%%%%%%%%%%%%%%%####%########=------------
-              .==-. :::=++****#########%#%#############%%%%%%%%##########*#+------------
-              -+-...---+*#########################****#######%%%%##%%######+-----=------
-             .=-..:--==+*#############************************##%%%%#%#####+---===-=====
-             .- .:-=+****##########**++=+++++*****************++*#%######*=-=======+====
-             :. :=+++**###########+======+++++++************+++===#%####*+==+*+++=-=++++
-             -..-=+**###########+=------===+++*######***++++++++=-=#####*+========-=+---
-            .==.-==**#########*+=: :::::--==+++++++***##**++*#####+*%##***++====-====:..
-            :=-.:-=+**########+=:--....:=+********+===+************++++++*++====++====--
-            ==.:.:=+**#######*+--=..:::++++++******++=-:++=---=-===+++=-:-----=+========
-           .==::::=+*########*-:.  .-.:==++**#####**++=:--+=-::==++=--*+=-::::---==+++++
-           :++-:.-=***######*--.   .-:.+**+=-+####**+=-:.=+==--=+**++:-#+=-=+--=========
-          .-++=:.:+****####*-+.   :-++ :=--=++**#**+=--:-=:----==-+**+-==:==-:.-==-----:
-         ..=++=- .=**+*###*=*-   .:-==: .:-=++++++==--==-::::---:-=+-=:++=-::..-==--==--
-         ..++==: .=*++*##+=#*:   ...::-:..::-----------:::====-:..:-:::=+===-:.=+====+++
-        ..:++=-.  :=++*#*=**+        ..:::::-----===-::-+*##*+=-=+=:---:-==-:-=+++++++++
-        ..=*+=-.  .:-==++**+-          ...::-==++**=--+*%%###+=*%%#--------==+++++++++++
-        ..+*+=.   .:++===++*-         ...::--=++**+=+*#######**###+==--::+++*+===+++++++
-       ..-+==-.   -**+-++-=*-      .....:::--=++++==++*###########*+==:..-##**++++++++=+
- ...     .  .:.  .***--+++=++:   ......:::---=+++**#########***++**#*+-...+*****++++++++
-.. .            ..=*+-**##-+*+-:....:::::--==++**############***+=+*##+- .=+++++++++++++
-..           .  .:.=+-*#*+==****===-==---====+*##########**+++++=+#*###+..++++**+++*****
-... .       .  ..:..=+=-:==-+******+***+++=+=*########********++=:=%%%%*.-*+++*****+**++
-:....          .... .=+- :-=+****++*****#***+**###*********####**=:+###+-*******++****+*
-.::-:...   ...::... ....::===****++**######*****#*****#######%%%##=:-++=+******#********
-  .::::::.....:..:. ..:::+#=.+**#**###########*#################*+::-=-=*********#******
-     .::... :-::=-. ...:::+#-:+*################################**++**+*#*******####****
-       ..:..::=-::...::::::**.:+*########################################*++++++********
- ...:  . .:..:::::..:-:::::+*-.-+*##########%%%###%%%%%%#%%%##%########*******+++*++++++
-:...:      .:.:-::...----::-+=..:=*#####%%%%%%%%%%%%%%%%%%%%%%%%%%%%###**************++*
--- .:..::    .:::.:-==+++=-==+:..:-+######%%%%%%%%%%%%%%%%%%%%%%%%###*******************
---.::.:::.:  ..--  ..:::--=-=+-..::-+**###%%%%%%%%%%%%%%%%%%%%%%%##*********************
-=--::::.-.:...-=.         -:..:..::-==+**####%%%%%%%%%%%%%%%%%%##%#++++********+++*+****
-===-::-:-.....:-..       .:.  ....::--=+**#####%%%%%%%%%%%%%####%%#*++====+====++++*****
---=-:--::....... :.      .:.......:::-=+**#######%%############%%#*****+++++++++===+=+++
-:::::--:::.........      :. .......::--==++**################%%%##*****###*#%#######***+
-.:.....:.-:.::...       .:.  . .:-::::---==+**#############%%%%######%%%%%########%%%###
- :..    ..::::  .....--:::....:+##=-:--====++*############%%######%%%%%%#########%%%%###
- .:        . .     ..--:.:-::=#%%%#----==+++**##################%%%%%###%%%%####%%%%%%%%</pre>
+<pre class="ascii" aria-label="ASCII art portrait of Harishwaran B">::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+
+
+
+                                        :: :---====-:
+                                   :=++++*+===***==***+=::::::-+====-:
+                                -=+%%%@@%#####%####%%%@%#**+**##===+*#*=-
+                              -*%%@@%%%@@@%%%@@%%%%%@@@@@%######+##%###%%*-
+                       :--+++*#%%%@@@@@@@@%%@@@@@@%%@@@@@@%%%##%%%%#*+=*###+:
+                    :=***#%%%%%%@@@@@@@@@@%@@@@@@@@@@@@%@@##%%%%@@%%##****=+=-
+                  -==*%%####%%%%%@@@@@@@@@@@@@@@@@@@@@@@@@%#%@@@@@@%%%%*#*=====
+                -*%%##%%#%%%%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%%@@@@@@@@@%%%%%#-=+::
+               =%@@%%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%%%##*===:
+              =%@@%%%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%%%%%%%#+**=
+            :=#%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%%@@@@@@@%%%%*+-
+           =#%%%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%%#%%@%%@@@%%#+:
+           *%#%@@@@@@@@@@@@@@@@@@%%#***++++***#####%%%%@@@@@@@@@@@@@@@%%%%@@@@%%##+:
+           =%@@@@@@@@@@@@@@@@@%%#*++========+++++*******##%%@@@@@@@@@@@@@@@@@@@@@#+-
+           :*%@@@@@@@@@@@@@@@%#**+============++++++++++***##%@%@@@@@@@@@@@@@@@@@%+:
+           =*%@@@@@@@@@@@@@@##*+++===============+==++++++***###*##%@@@@@@@@@@@@#=:
+            -+%@@@@@@@@@@@@#**+++++====================++++****+==+*#%@@@@@@@@@%+:
+               +@@@@@@@@@@#*+++++++===========-==--======+++++=====+*#@@@@@@@@@*-
+                *@@@@@@@@%*+++++++====-------------------==========+*#%@@@@@@@#-
+                +%@@@@@@@%*+++======-------------==================+*#@@@@@@@@*:
+                :+%@@@@@@%+++=+++++++++==========++**#####***++======*%@@@@@@@+
+                 -#@@@@@@#===+++****####***+++++*************++++==---=@@@@@@%-
+                  :*@%=+===++**+**######**#*******++++***********=--:-++%@@@@+
+                   :*#=+--#+***++**#####**+*+===++++*########*++++-===*%*#@@+
+                     =%@+=#+++****#%@%%%##+++==+==+*#%##%@@##%#*++====+%@#@*
+                      +@*:=++*###*##%#%%#*++=---=--+**#####**++===-----+%%#-
+                    -++#+-==+++++++*****+++=-:::-==-====+++==-----:----=#*=++:
+                   :*#**==-=========+======--::::-==-====------:::::----+*++#*:
+                   +#*++==------==========-------------------:-:::::----+*=-*#+
+                   +*+++====-------===+=--=+==+++++=--=++====-----------+#*=+*+
+                   :*+++=========++++**++*#%#***#%%%*+++++++====-----=--+#*==+-
+                    =*+*=======+++++++++*%%%@%%%@@%%#+==+++++===========#++=+-
+                     ++*+====+++++++++++#%@@@@@@@@@%#*+++++++++=======+*#==+=
+                     :++#*++++++++++*###%%%%%##*##%%#######**+++==++***#*-=-
+                      -=*##*+++++*##%@@%%%%###########%%@@@%%#++++*##*##+--
+                       :-*####**+*%@@@@@%##*++++++++*#%%%%@@@#++**#####*:
+                         -###%##**#@@%#*++++++++++++==++**###*+*#######-
+                          =%%%%%#**##*++++++++*+**+++++++++****##%%###=
+                           =%%%%%%####******####%%##**+++****##%%%%%%+
+                            =%%@@%%%@%%#*******##**+++++**##%%%%%%%%+:
+                             =#@@@@@@@@%#***+++***+++++*##%%@@@@@%#+-:
+                             :+*%@@@@@@@%%#%###########%%%@@@@@@#+===:
+                             :++*#%@@@@@@@@@%%@@@@%%%%@@@@@@@%#*+====-:
+                             -++++**#%@@@@@@@@@@@@@@@@@@@%%##*+++=====*-
+                           :**+++++****#%%%@@@@@@@%%%%##***++++++=====#+
+                           -#*++++++*******#########*****++++++++=====#-
+                           :##+++++++*******#######******++++++++====*=
+                            =#+++++++++*****************++++++++++++*+
+                            :*++++++++++++**************+++++++++++*+
+                             =*++++++++++++************++**++++++*#=                      ::
+                              +*++++++++++++*********************#=                          :::
+                              -#***+++++++++********************#+                                ::
+                               ******+++++*********************#*</pre>
 <button class="hotspot" style="left:46%;top:26%" aria-label="Explorer mindset"><span>/ explorer mindset — always testing new tech</span></button>
 <button class="hotspot" style="left:58%;top:40%" aria-label="Vision"><span>/ vision — LiDAR, cameras, OpenCV</span></button>
 <button class="hotspot" style="left:42%;top:58%" aria-label="Builder"><span>/ builder — ROS 2, STM32, CAN</span></button>
@@ -307,6 +304,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 0;color:#62626b;font-size
 <li><span>College</span><span>CARE College of Engg.</span></li>
 <li><span>Focus</span><span>Embedded · ADAS · Robotics</span></li>
 <li><span>Core stack</span><span>ROS 2 · C++17 · STM32</span></li>
+<li><span>Member</span><span>🟢 NVIDIA Developer Program</span></li>
 <li><span>Profiles</span><span><a href="https://github.com/Harishwaran18">GitHub</a> · <a href="https://www.linkedin.com/in/harishwaran-baskaran-b5364a252">LinkedIn</a> · <a href="https://x.com/Harishwaran1826">X</a></span></li>
 </ul>
 </div>
@@ -352,6 +350,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 0;color:#62626b;font-size
 <p class="sec-tag">[ 06 ] · ACHIEVEMENTS &amp; LEADERSHIP</p>
 <h2>Recognition</h2>
 <div class="awards">
+<div class="award"><h3>🟢 NVIDIA Developer Program — Official Member</h3><p>Official member of the NVIDIA Developer Program and NVIDIA 6G Developer Program (AI Aerial) — access to NVIDIA software releases, developer events and technical training resources.</p></div>
 <div class="award"><h3>Patent Applied — FIRE-CV</h3><p>Co-inventor of a model-free OpenCV fire detection system with ROI filtering and anti-spoofing.</p></div>
 <div class="award"><h3>Smart India Hackathon 2025 &amp; 2026</h3><p>Team leader — problem decomposition, ROS 2 architecture, embedded integration.</p></div>
 <div class="award"><h3>Innovation Challenge — Winner</h3><p>Workshop on Innovation &amp; Entrepreneurship, CARE College of Engineering.</p></div>
