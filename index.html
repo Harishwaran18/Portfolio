@@ -2,280 +2,140 @@
 <html lang="en"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Harishwaran B — Embedded Systems & Automotive Software Engineer</title>
-<meta name="description" content="Harishwaran B, pre-final year ECE at CARE College of Engineering. Embedded systems, automotive software, ADAS and robotics — ROS 2, C++17, STM32, LiDAR. NVIDIA Developer Program member.">
+<meta name="description" content="Harishwaran B, pre-final year ECE at CARE College of Engineering, Tiruchirappalli. Embedded systems, automotive software, ADAS and robotics. ROS 2, C++17, STM32, LiDAR. NVIDIA Developer Program member.">
 <meta property="og:title" content="Harishwaran B — Portfolio"><meta property="og:type" content="website">
 <meta property="og:url" content="https://harishwaran18.github.io/Portfolio/">
 <link rel="icon" href="profile.jpg">
 <style>
-:root{--ink:#14213d;--muted:#5a6a85;--line:#e3e8f2;--bg:#ffffff;--soft:#f6f8fc;--accent:#e76f00;--navy:#0f1e3d}
+:root{--text:#1a1d23;--muted:#5c6470;--line:#e4e7ec;--bg:#fff;--soft:#f7f8fa;--accent:#1d4ed8;--navy:#111827}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);line-height:1.65;background:var(--bg)}
-a{color:#175cd3;text-decoration:none}a:hover{text-decoration:underline}
-.wrap{max-width:1060px;margin:0 auto;padding:0 24px}
-header{position:sticky;top:0;background:rgba(255,255,255,.95);border-bottom:1px solid var(--line);z-index:10}
-.nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0;flex-wrap:wrap;gap:12px}
-.brand{font-weight:800;color:var(--ink);display:flex;align-items:center;gap:10px}
-.brand img{width:36px;height:36px;border-radius:50%;object-fit:cover}
-.nav nav{display:flex;gap:20px;flex-wrap:wrap;font-size:.93rem;font-weight:600}
-.nav nav a{color:var(--muted)}
-.resume-btn{background:var(--navy);color:#fff!important;padding:8px 16px;border-radius:8px}
-.hero{display:grid;grid-template-columns:1.55fr 1fr;gap:48px;padding:72px 0 56px;align-items:center}
-.eyebrow{color:var(--accent);font-weight:800;letter-spacing:.14em;font-size:.8rem;text-transform:uppercase}
-h1{font-family:Georgia,serif;font-weight:600;font-size:clamp(2.3rem,5vw,3.6rem);line-height:1.12;margin:14px 0 18px}
-.lead{color:var(--muted);font-size:1.1rem;max-width:620px}
-.cta{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
-.btn{display:inline-block;padding:12px 24px;border-radius:9px;font-weight:700;border:1px solid var(--line);color:var(--ink);background:#fff}
-.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
-.profile-card{background:var(--navy);color:#fff;border-radius:20px;padding:28px;text-align:center}
-.profile-card img{width:170px;height:170px;border-radius:50%;object-fit:cover;object-position:center 20%;border:4px solid rgba(255,255,255,.25)}
-.profile-card h2{font-size:1.35rem;margin:16px 0 4px}
-.profile-card p{color:#b9c8e4;font-size:.93rem}
-.profile-card ul{list-style:none;text-align:left;margin-top:20px;font-size:.92rem;display:flex;flex-direction:column;gap:9px}
-.profile-card li{display:flex;justify-content:space-between;gap:10px;border-top:1px solid rgba(255,255,255,.16);padding-top:9px}
-.profile-card li span:first-child{color:#8fa5c8}
-.profile-card a{color:#ffb224;font-weight:700}
-.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden}
-.metric{background:var(--soft);padding:22px;text-align:center}
-.metric b{font-size:1.7rem;display:block;color:var(--navy)}
-.metric span{color:var(--muted);font-size:.85rem}
-section{padding:60px 0 4px;scroll-margin-top:80px}
-.sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:8px}
-.sec-head .no{font-family:Georgia,serif;font-style:italic;color:var(--accent)}
-h2{font-family:Georgia,serif;font-weight:600;font-size:clamp(1.8rem,3.6vw,2.5rem)}
-.sub{color:var(--muted);max-width:700px;margin-bottom:30px}
-.exp{border-top:1px solid var(--line)}
-.exp-row{display:grid;grid-template-columns:170px 1fr 1.35fr;gap:24px;padding:24px 0;border-bottom:1px solid var(--line)}
-.when{color:var(--muted);font-weight:700;font-size:.9rem}
-.org{color:#175cd3;font-weight:700;font-size:.92rem}
-.exp-row p{color:var(--muted)}
-.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:20px}
-.proj{border:1px solid var(--line);border-radius:16px;padding:26px;background:#fff}
-.proj:hover{box-shadow:0 14px 30px rgba(20,33,61,.10)}
-.proj h3{margin-bottom:8px}.proj h3 a{color:var(--ink)}
-.proj p{color:var(--muted);font-size:.96rem}
-.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
-.tag{font-size:.76rem;font-weight:600;padding:4px 11px;border-radius:999px;background:#eff4ff;color:#175cd3}
-.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
-.skill{background:var(--soft);border:1px solid var(--line);border-radius:16px;padding:24px}
-.skill h3{font-size:1rem;margin-bottom:12px}
-.awards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
-.award{border-left:3px solid var(--accent);background:var(--soft);border-radius:0 14px 14px 0;padding:22px}
-.award p{color:var(--muted);font-size:.94rem;margin-top:6px}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--text);background:var(--bg);line-height:1.65;font-size:16px}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1020px;margin:0 auto;padding:0 24px}
+header{border-bottom:1px solid var(--line);position:sticky;top:0;background:#fff;z-index:10}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0;flex-wrap:wrap;gap:12px}
+.brand{font-weight:700;color:var(--text);display:flex;align-items:center;gap:10px}
+.brand img{width:34px;height:34px;border-radius:50%;object-fit:cover}
+.nav nav{display:flex;gap:22px;flex-wrap:wrap;font-size:.94rem}
+.nav nav a{color:var(--muted);font-weight:500}
+.nav nav a:hover{color:var(--text);text-decoration:none}
+.hero{display:grid;grid-template-columns:1.6fr 1fr;gap:56px;padding:76px 0 64px;align-items:start}
+.role{color:var(--accent);font-weight:600;font-size:.92rem;letter-spacing:.02em}
+h1{font-size:clamp(2.2rem,4.6vw,3.2rem);line-height:1.15;letter-spacing:-.02em;margin:12px 0 18px;font-weight:750}
+.lead{color:var(--muted);font-size:1.08rem;max-width:600px}
+.lead strong{color:var(--text);font-weight:600}
+.links{display:flex;gap:22px;margin-top:30px;flex-wrap:wrap;font-weight:600;font-size:.96rem}
+.photo{width:100%;max-width:300px;border-radius:12px;display:block}
+.caption{color:var(--muted);font-size:.88rem;margin-top:12px;max-width:300px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.fact{padding:22px 18px;border-right:1px solid var(--line)}
+.fact:last-child{border-right:none}
+.fact b{font-size:1.55rem;display:block;letter-spacing:-.01em}
+.fact span{color:var(--muted);font-size:.86rem}
+section{padding:64px 0 8px;scroll-margin-top:84px}
+h2{font-size:1.7rem;letter-spacing:-.015em;margin-bottom:8px;font-weight:720}
+.sub{color:var(--muted);max-width:680px;margin-bottom:34px}
+.row{display:grid;grid-template-columns:170px 1fr 1.4fr;gap:26px;padding:24px 0;border-top:1px solid var(--line)}
+.row:last-child{border-bottom:1px solid var(--line)}
+.when{color:var(--muted);font-size:.92rem}
+.org{color:var(--muted);font-size:.93rem}
+.row p{color:var(--muted)}
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+.proj{border:1px solid var(--line);border-radius:12px;padding:26px}
+.proj:hover{border-color:#c9d2e0}
+.proj h3{font-size:1.06rem;margin-bottom:8px}.proj h3 a{color:var(--text)}
+.proj p{color:var(--muted);font-size:.95rem}
+.tags{color:var(--muted);font-size:.84rem;margin-top:14px;font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:26px 40px}
+.skill h3{font-size:.98rem;margin-bottom:8px}
+.skill p{color:var(--muted);font-size:.95rem}
+.awards{list-style:none}
+.awards li{padding:18px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1.4fr;gap:26px}
+.awards li:last-child{border-bottom:1px solid var(--line)}
+.awards p{color:var(--muted)}
 .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
-.gallery figure{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff}
-.gallery img{width:100%;height:320px;object-fit:cover;display:block}
-.gallery figcaption{padding:16px 20px;color:var(--muted);font-size:.94rem}
-.gallery figcaption strong{color:var(--ink);display:block;margin-bottom:4px}
-.expo-caption{font-family:Georgia,serif;font-style:italic;font-size:1.2rem;margin-bottom:12px}
-.portrait{width:min(460px,100%);height:auto;display:block;margin:28px auto 0;border-radius:18px;border:1px solid var(--line)}
-.contact-form{border:1px solid var(--line);border-radius:16px;padding:30px;max-width:720px;background:#fff}
-.contact-form label{font-weight:700;font-size:.92rem;display:block;margin:16px 0 6px}
-.contact-form input,.contact-form textarea{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:9px;font:inherit}
-.contact{background:var(--navy);color:#fff;border-radius:22px;padding:48px;margin:64px 0;text-align:center}
-.contact p{color:#b9c8e4;max-width:560px;margin:14px auto 26px}
-.contact .btn{background:transparent;color:#fff;border-color:rgba(255,255,255,.35)}
-.contact .btn.primary{background:var(--accent);border-color:var(--accent)}
-footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);font-size:.92rem;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-@media(max-width:880px){.hero{grid-template-columns:1fr}.exp-row{grid-template-columns:1fr;gap:8px}.contact{padding:36px 22px}}
-
-/* designer animations */
-.brand span{background:linear-gradient(90deg,#14213d,#e76f00,#175cd3,#14213d);background-size:220% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 5s linear infinite;font-size:1.12rem}
-@keyframes shine{to{background-position:220% center}}
-.hero-name{font-family:Georgia,serif;font-size:clamp(2.6rem,6vw,4.4rem);line-height:1.05;font-weight:700;background:linear-gradient(92deg,#0f1e3d 20%,#e76f00 45%,#175cd3 65%,#0f1e3d 90%);background-size:220% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite;margin:10px 0 6px}
-.hero-name em{font-style:italic}
-.profile-card{transition:transform .35s,box-shadow .35s}
-.profile-card:hover{transform:translateY(-6px);box-shadow:0 24px 48px rgba(15,30,61,.28)}
-.profile-card img{animation:floaty 5s ease-in-out infinite}
-@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
-.btn{transition:transform .2s,box-shadow .2s}
-.btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(20,33,61,.16);text-decoration:none}
-.proj,.award,.skill,.gallery figure{transition:transform .25s,box-shadow .25s}
-.proj:hover,.award:hover,.skill:hover,.gallery figure:hover{transform:translateY(-5px);box-shadow:0 18px 36px rgba(20,33,61,.13)}
-.gallery img{transition:transform .5s}
-.gallery figure:hover img{transform:scale(1.05)}
-.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
-.reveal.visible{opacity:1;transform:none}
-.footer-band{background:#070d1f;margin-top:10px;padding:34px 0 0;overflow:hidden}
-.footer-band .foot-row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:#8fa5c8;font-size:.92rem;padding-bottom:22px}
-.watermark{font-family:Georgia,serif;font-weight:700;font-size:clamp(2.2rem,8.4vw,8rem);line-height:.86;text-align:center;white-space:nowrap;letter-spacing:.01em;color:transparent;-webkit-text-stroke:1.5px rgba(255,178,36,.75);text-shadow:0 0 22px rgba(231,111,0,.45),0 0 60px rgba(23,92,211,.35);animation:glow 3.2s ease-in-out infinite alternate;user-select:none}
-@keyframes glow{from{text-shadow:0 0 12px rgba(231,111,0,.35),0 0 34px rgba(23,92,211,.25)}to{text-shadow:0 0 30px rgba(255,178,36,.85),0 0 84px rgba(23,92,211,.55)}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
-
-/* ===== DARK THEME — editorial console ===== */
-:root{--ink:#f5f5f2;--muted:#9c9ca5;--line:#23232b;--bg:#050506;--soft:#0b0b0e;--accent:#2e3dff;--navy:#0a0d24}
-body{background:#050506;color:#f5f5f2}
-header{background:rgba(5,5,6,.94)}
-header:before{content:"";display:block;height:2px;background:#2e3dff}
-.brand span{background:linear-gradient(90deg,#f5f5f2,#4d5cff,#f5f5f2);background-size:220% auto;-webkit-background-clip:text;background-clip:text;color:transparent}
-.nav nav{border:1px solid var(--line);gap:0}
-.nav nav a{padding:9px 15px;border-right:1px solid var(--line);color:#9c9ca5}
-.nav nav a:last-child{border-right:none}
-.resume-btn{background:#2e3dff}
-.hero{background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1px);background-size:26px 26px;position:relative}
-.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(640px 340px at 30% 0%,rgba(46,61,255,.24),transparent 70%);pointer-events:none}
-.eyebrow{color:#4d5cff;font-family:ui-monospace,Consolas,monospace}
-.hero-name{background:linear-gradient(92deg,#f5f5f2 25%,#4d5cff 50%,#f5f5f2 75%);background-size:220% auto;-webkit-background-clip:text;background-clip:text;color:transparent}
-h1{color:#f5f5f2}
-.btn{background:transparent;color:#f5f5f2;border-color:#33333c}
-.btn.primary{background:#2e3dff;border-color:#2e3dff;color:#fff}
-.profile-card{background:#0b0b0e;border:1px solid var(--line)}
-.profile-card img{border-color:#2e3dff;box-shadow:0 0 34px rgba(46,61,255,.55)}
-.metric{background:#0b0b0e}.metric b{color:#f5f5f2;font-family:Georgia,serif;font-weight:500}
-.sec-head .no{font-family:ui-monospace,Consolas,monospace;color:#4d5cff;font-style:normal}
-.org{color:#4d5cff}
-.proj,.skill,.award,.gallery figure,.contact-form{background:#0b0b0e;border-color:var(--line)}
-.proj h3 a{color:#f5f5f2}
-.tag{background:transparent;border:1px solid var(--line);color:#9c9ca5;font-family:ui-monospace,Consolas,monospace}
-.award{border-left-color:#2e3dff}
-.contact{background:radial-gradient(700px 380px at 20% 0%,rgba(46,61,255,.30),#07070a 70%);border:1px solid var(--line)}
-.contact-form input,.contact-form textarea{background:#07070a;border-color:#33333c;color:#fff}
-a{color:#8b96ff}
-/* 3D hologram portrait */
-.holo-section{text-align:center}
-.holo-stage{perspective:1100px;display:flex;justify-content:center;padding:30px 0 10px}
-.holo{position:relative;width:min(380px,86vw);transform-style:preserve-3d;transition:transform .25s ease-out}
-.holo img{width:100%;display:block;border:1px solid rgba(77,92,255,.65);box-shadow:0 0 44px rgba(46,61,255,.55),0 30px 70px rgba(0,0,0,.7);filter:contrast(1.06) saturate(.92)}
-.holo:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(77,92,255,.10) 0 2px,transparent 2px 5px);pointer-events:none;z-index:2}
-.holo:after{content:"";position:absolute;left:0;right:0;height:64px;top:-64px;background:linear-gradient(180deg,transparent,rgba(77,92,255,.35),transparent);animation:scan 3.6s linear infinite;z-index:3;pointer-events:none}
-@keyframes scan{to{transform:translateY(640px)}}
-.holo-ring{position:absolute;left:50%;bottom:-34px;width:300px;height:64px;transform:translateX(-50%) rotateX(72deg);border:2px solid rgba(16,217,163,.8);border-radius:50%;box-shadow:0 0 30px rgba(16,217,163,.65),inset 0 0 24px rgba(16,217,163,.4);animation:ringpulse 2.6s ease-in-out infinite}
-@keyframes ringpulse{0%,100%{opacity:.65}50%{opacity:1}}
-.holo-tag{position:absolute;z-index:4;font-family:ui-monospace,Consolas,monospace;font-size:.76rem;color:#d7d7de;background:rgba(7,7,10,.88);border:1px solid #2c2c38;padding:6px 11px;transform:translateZ(46px);white-space:nowrap}
-.holo-caption{font-family:ui-monospace,Consolas,monospace;color:#62626b;font-size:.85rem;margin-top:56px}
-.watermark{-webkit-text-stroke:1.5px rgba(77,92,255,.85);text-shadow:0 0 24px rgba(46,61,255,.6),0 0 70px rgba(46,61,255,.35)}
-
-/* polish pass */
-h2{font-size:clamp(2rem,4.2vw,3.2rem)}
-.hero{padding:84px 0 64px}
-.proj:hover,.skill:hover,.award:hover{box-shadow:0 0 0 1px rgba(77,92,255,.5),0 18px 40px rgba(46,61,255,.18)}
-.gallery figcaption strong{color:#f5f5f2}
-.expo-caption{color:#f5f5f2}
-.metrics{border-radius:0}
-.metric span{font-family:ui-monospace,Consolas,monospace;text-transform:uppercase;letter-spacing:.1em;font-size:.72rem}
-.profile-card{border-radius:0}
-.proj,.skill,.award,.gallery figure,.contact-form{border-radius:0}
-.btn,.resume-btn{border-radius:0}
-.brand img{border-radius:0}
-.profile-card img{border-radius:50%}
-
-/* AY-style front */
-.hero-ay{position:relative;overflow:hidden;margin:0 calc(50% - 50vw);padding:96px 24px 150px;text-align:center;color:#23233a}
-.hero-bg{position:absolute;inset:0;width:100%;height:100%}
-.hero-ay-inner{position:relative;max-width:900px;margin:0 auto}
-.ay-eyebrow{letter-spacing:.42em;font-weight:700;font-size:.82rem;color:#4a4a72}
-.ay-title{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-weight:850;font-size:clamp(3rem,7.4vw,5.6rem);line-height:1.04;letter-spacing:-.02em;color:#2b2b3d;margin:22px 0 10px}
-.ay-title span{color:#5a5fc0}
-.ay-sub{display:inline-block;font-size:clamp(1.25rem,2.6vw,1.8rem);font-weight:650;color:#3a3a52;border-bottom:3px solid #8a8fd0;padding-bottom:3px;margin:14px 0 22px}
-.ay-lead{font-size:1.06rem;color:#3f3f58;font-weight:550}
-.ay-cta{display:flex;gap:0;justify-content:center;margin:38px 0 26px;flex-wrap:wrap}
-.ay-btn{padding:20px 38px;font-weight:800;font-size:.92rem;letter-spacing:.06em}
-.ay-btn.black{background:#10101c;color:#fff}
-.ay-btn.white{background:#ffffff;color:#23233a}
-.ay-btn:hover{text-decoration:none;transform:translateY(-2px)}
-.ay-small{letter-spacing:.22em;font-size:.78rem;color:#4a4a72;font-weight:650}
-.ay-bold{letter-spacing:.14em;font-weight:800;font-size:.92rem;margin:14px 0;color:#2b2b3d}
-.ay-stats{color:#2b2b3d;font-size:.98rem}
-.ay-link{margin-top:18px}.ay-link a{color:#3a3a52;text-decoration:underline}
+.gallery figure{border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.gallery img{width:100%;height:300px;object-fit:cover;display:block}
+.gallery figcaption{padding:15px 18px;color:var(--muted);font-size:.92rem}
+.gallery figcaption strong{color:var(--text);display:block;margin-bottom:3px}
+.expo-caption{font-size:1.05rem;font-weight:600;margin-bottom:10px}
+.sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:8px}
+.sec-head .no{color:var(--muted);font-family:ui-monospace,Consolas,monospace;font-size:.9rem}
+form{max-width:640px}
+label{font-weight:600;font-size:.92rem;display:block;margin:18px 0 6px}
+input,textarea{width:100%;padding:11px 13px;border:1px solid var(--line);border-radius:8px;font:inherit}
+button{margin-top:22px;background:var(--navy);color:#fff;border:none;padding:12px 26px;border-radius:8px;font-weight:600;font-size:.96rem;cursor:pointer}
+button:hover{background:#1f2937}
+footer{border-top:1px solid var(--line);margin-top:80px;padding:30px 0 44px;color:var(--muted);font-size:.9rem;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:860px){.hero{grid-template-columns:1fr}.row{grid-template-columns:1fr;gap:8px}.awards li{grid-template-columns:1fr;gap:6px}}
 </style></head><body>
 <header><div class="wrap nav">
-<a class="brand" href="#"><img src="profile.jpg" alt="Harishwaran B"><span>Harishwaran B</span></a>
-<nav><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#expo">Expo</a><a href="#contact-form">Contact</a>
-<a href="https://github.com/Harishwaran18">GitHub</a><a href="https://www.linkedin.com/in/harishwaran-baskaran-b5364a252">LinkedIn</a><a href="https://x.com/Harishwaran1826">X</a>
-<a class="resume-btn" href="Harishwaran_B_Resume_Single_Page.pdf">Resume</a></nav>
+<a class="brand" href="#"><img src="profile.jpg" alt="Harishwaran B">Harishwaran B</a>
+<nav><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#expo">Gallery</a><a href="#contact">Contact</a>
+<a href="https://github.com/Harishwaran18">GitHub</a><a href="https://www.linkedin.com/in/harishwaran-baskaran-b5364a252">LinkedIn</a><a href="Harishwaran_B_Resume_Single_Page.pdf">Resume</a></nav>
 </div></header>
 <div class="wrap">
 
-
 <div class="hero">
 <div>
-<p class="eyebrow">Embedded Systems · Automotive Software · ADAS</p>
-<p class="hero-name">Harishwaran <em>B</em></p>
-<h1>I explore new tech &amp; build systems that survive the <em>real world</em></h1>
-<p class="lead">Techie and explorer in Tiruchirappalli — I chase new technology, break it down, and build with it: ROS 2 LiDAR perception, a 50 Hz emergency-braking stack with CAN safety logic, STM32 firmware and an offline voice-controlled robot. Safety checks in code, tests before claims.</p>
-<div class="cta"><a class="btn primary" href="#projects">See my work</a><a class="btn" href="Harishwaran_B_Resume_Single_Page.pdf">Resume</a><a class="btn" href="#contact-form">Let's talk ↗</a></div>
+<p class="role">Embedded Systems · Automotive Software · ADAS</p>
+<h1>Harishwaran B</h1>
+<p class="lead">Pre-final year Electronics and Communication Engineering student at <strong>CARE College of Engineering</strong>, Tiruchirappalli. I build autonomous systems — <strong>ROS 2 LiDAR perception</strong>, a <strong>50 Hz emergency-braking stack</strong> with CAN safety logic, and <strong>STM32 firmware</strong>. Member of the <strong>NVIDIA Developer Program</strong>.</p>
+<div class="links"><a href="Harishwaran_B_Resume_Single_Page.pdf">Resume (PDF)</a><a href="https://github.com/Harishwaran18">GitHub</a><a href="https://www.linkedin.com/in/harishwaran-baskaran-b5364a252">LinkedIn</a><a href="https://x.com/Harishwaran1826">X</a><a href="mailto:harishwaran1826@gmail.com">harishwaran1826@gmail.com</a></div>
 </div>
-<div class="profile-card">
-<img src="profile.jpg" alt="Harishwaran B">
-<h2>Harishwaran B</h2>
-<p>Pre-final year ECE · CARE College of Engineering</p>
-<ul>
-<li><span>Location</span><span>Tiruchirappalli, TN</span></li>
-<li><span>Focus</span><span>Embedded · ADAS · Robotics</span></li>
-<li><span>Core stack</span><span>ROS 2 · C++17 · STM32 · LiDAR</span></li>
-<li><span>Member</span><span>🟢 NVIDIA Developer Program</span></li>
-<li><span>Status</span><span>Open to internships &amp; roles</span></li>
-<li><span>Profiles</span><span><a href="https://github.com/Harishwaran18">GitHub</a> · <a href="https://www.linkedin.com/in/harishwaran-baskaran-b5364a252">LinkedIn</a> · <a href="https://x.com/Harishwaran1826">X</a></span></li>
-</ul>
-</div>
+<div><img class="photo" src="profile.jpg" alt="Harishwaran B"><p class="caption">Tiruchirappalli, Tamil Nadu · Open to embedded, automotive and robotics internships and roles.</p></div>
 </div>
 
-<div class="metrics reveal">
-<div class="metric"><b>27+</b><span>GitHub repositories</span></div>
-<div class="metric"><b>50 Hz</b><span>AEB decision loop</span></div>
-<div class="metric"><b>1</b><span>Patent applied (FIRE-CV)</span></div>
-<div class="metric"><b>2×</b><span>Smart India Hackathon leader</span></div>
+<div class="facts">
+<div class="fact"><b>27+</b><span>GitHub repositories</span></div>
+<div class="fact"><b>50 Hz</b><span>AEB decision loop</span></div>
+<div class="fact"><b>1</b><span>Patent applied (FIRE-CV)</span></div>
+<div class="fact"><b>2×</b><span>Smart India Hackathon team leader</span></div>
+<div class="fact"><b>7.85</b><span>CGPA / 10</span></div>
 </div>
 
-<section class="reveal" id="experience"><div class="sec-head"><span class="no">01</span><h2>Experience</h2></div>
+<section id="experience"><h2>Experience</h2>
 <p class="sub">Internships and training across space technology, autonomous drones and engineering.</p>
-<div class="exp">
-<div class="exp-row"><p class="when">Jun – Jul 2026</p><div><h3>Summer Internship &amp; Technical Training</h3><p class="org">India Space Lab</p></div><p>Drone technology, CanSat &amp; CubeSat programs, rocketry, remote sensing &amp; GIS, disaster management.</p></div>
-<div class="exp-row"><p class="when">Sep – Dec 2025</p><div><h3>Intern</h3><p class="org">Solvonations Technologies</p></div><p>Three-month engineering internship; project details confidential under NDA.</p></div>
-<div class="exp-row"><p class="when">Oct 2025</p><div><h3>AI &amp; Hardware Engineer</h3><p class="org">Asraelon — AI drone startup</p></div><p>Designed a 2 kg-payload AI autonomous hexacopter: Pixhawk, 4S battery, GPS/compass, 360° camera, costed component list.</p></div>
-<div class="exp-row"><p class="when">Jan – Feb 2025</p><div><h3>Social Media Intern</h3><p class="org">Tech Education World</p></div><p>Content and outreach for a technical education platform.</p></div>
-<div class="exp-row"><p class="when">2024 – 2028</p><div><h3>B.E. Electronics and Communication Engineering</h3><p class="org">CARE College of Engineering</p></div><p>CGPA 7.85/10. NIELIT Calicut Emerging Technologies; LinkedIn Learning — AI Engineering, Embedded Systems.</p></div>
+<div>
+<div class="row"><p class="when">Jun – Jul 2026</p><div><h3>Summer Internship &amp; Technical Training</h3><p class="org">India Space Lab</p></div><p>Drone technology, CanSat &amp; CubeSat programs, rocketry, remote sensing &amp; GIS, disaster management.</p></div>
+<div class="row"><p class="when">Sep – Dec 2025</p><div><h3>Intern</h3><p class="org">Solvonations Technologies</p></div><p>Three-month engineering internship; project details confidential under NDA.</p></div>
+<div class="row"><p class="when">Oct 2025</p><div><h3>AI &amp; Hardware Engineer</h3><p class="org">Asraelon — AI drone startup</p></div><p>Designed a 2 kg-payload AI autonomous hexacopter: Pixhawk flight controller, 4S battery, GPS/compass, 360° camera, with costed component list and trade-off analysis.</p></div>
+<div class="row"><p class="when">Jan – Feb 2025</p><div><h3>Social Media Intern</h3><p class="org">Tech Education World</p></div><p>Content and outreach for a technical education platform.</p></div>
+<div class="row"><p class="when">2024 – 2028</p><div><h3>B.E. Electronics and Communication Engineering</h3><p class="org">CARE College of Engineering</p></div><p>CGPA 7.85/10. NIELIT Calicut Emerging Technologies; LinkedIn Learning — AI Engineering, Embedded Systems.</p></div>
 </div></section>
 
-
-<section class="reveal holo-section" id="portrait">
-<div class="sec-head" style="justify-content:center"><span class="no">[ * ]</span><h2>Is this who you need?</h2></div>
-<p class="sub" style="margin:0 auto 10px">Move your mouse over the hologram — it follows you in 3D.</p>
-<div class="holo-stage"><div class="holo" id="holo">
-<img src="portrait-bw.jpg" alt="3D hologram portrait of Harishwaran B">
-<span class="holo-tag" style="left:-18px;top:16%">/ explorer mindset</span>
-<span class="holo-tag" style="right:-18px;top:38%">/ vision — LiDAR · OpenCV</span>
-<span class="holo-tag" style="left:-18px;top:62%">/ builder — ROS 2 · STM32</span>
-<span class="holo-tag" style="right:-18px;top:82%">/ 🟢 NVIDIA Developer</span>
-<div class="holo-ring"></div>
-</div></div>
-<p class="holo-caption">HARISHWARAN B · HOLOGRAM v1.0 · TIRUCHIRAPPALLI</p>
-</section>
-
-<section class="reveal" id="projects"><div class="sec-head"><span class="no">02</span><h2>Selected Projects</h2></div>
-<p class="sub">Systems designed, built and tested end to end — from sensor data to safety-critical actuation.</p>
+<section id="projects"><h2>Projects</h2>
+<p class="sub">Selected work. All code is public on GitHub.</p>
 <div class="projects">
-<article class="proj"><h3><a href="https://github.com/Harishwaran18/Final-Year-Project">Autonomous Emergency Braking Stack ↗</a></h3><p>6-package ROS 2 Humble workspace in C++17: 3D LiDAR perception, ground removal, Euclidean clustering, EKF tracking, 50 Hz time-to-collision state machine, CAN brake commands with rolling counters and SAE-J1850 CRC-8.</p><div class="tags"><span class="tag">ROS 2</span><span class="tag">C++17</span><span class="tag">LiDAR</span><span class="tag">CAN</span></div></article>
-<article class="proj"><h3><a href="https://github.com/Harishwaran18/Fovea-Lidar">Adaptive 2.5D LiDAR Mapping ↗</a></h3><p>CPU-based variable-resolution 2.5D mapping with depth-aware segmentation — Smart India Hackathon 2026.</p><div class="tags"><span class="tag">Python</span><span class="tag">LiDAR</span><span class="tag">SIH 2026</span></div></article>
-<article class="proj"><h3><a href="https://github.com/Harishwaran18/NLP-for-Robotics">NLP for Robotics ↗</a></h3><p>Offline voice-controlled expo robot: Vosk speech recognition, pyttsx3 replies, Arduino motion — no cloud, no API keys.</p><div class="tags"><span class="tag">Python</span><span class="tag">Vosk</span><span class="tag">Arduino</span></div></article>
-<article class="proj"><h3><a href="https://github.com/Harishwaran18/Skin-Diseases-Classification">SkinCare AI ↗</a></h3><p>AI-assisted skin-health monitoring: symptom tracking, trigger analysis, honest-uncertainty screening, doctor-ready PDF reports.</p><div class="tags"><span class="tag">FastAPI</span><span class="tag">React</span><span class="tag">PyTorch</span></div></article>
-<article class="proj"><h3><a href="https://github.com/Harishwaran18/AI-Crop-Monitoring">AI Crop Monitoring ↗</a></h3><p>Crop health, soil and pest-risk monitoring from multispectral imagery — Smart India Hackathon 2025.</p><div class="tags"><span class="tag">Python</span><span class="tag">SIH 2025</span></div></article>
-<article class="proj"><h3><a href="https://github.com/Harishwaran18/Unichip">Unichip ↗</a></h3><p>Verification-first hardware engineering for VLSI, PCB and 3D CAD — every claim checked by a real EDA/CAD tool.</p><div class="tags"><span class="tag">VLSI</span><span class="tag">EDA</span><span class="tag">Python</span></div></article>
+<article class="proj"><h3><a href="https://github.com/Harishwaran18/Final-Year-Project">Autonomous Emergency Braking Stack</a></h3><p>6-package ROS 2 Humble workspace in C++17: 3D LiDAR perception, ground removal, Euclidean clustering, Extended Kalman Filter tracking, and a 4-stage time-to-collision state machine at 50 Hz sending brake commands over virtual CAN with rolling counters and SAE-J1850 CRC-8.</p><p class="tags">ROS 2 · C++17 · LiDAR · CAN</p></article>
+<article class="proj"><h3><a href="https://github.com/Harishwaran18/Fovea-Lidar">Adaptive 2.5D LiDAR Mapping</a></h3><p>CPU-based variable-resolution 2.5D mapping with depth-aware segmentation for dynamic environment perception. Smart India Hackathon 2026, problem statement SIH26053.</p><p class="tags">Python · LiDAR · SIH 2026</p></article>
+<article class="proj"><h3><a href="https://github.com/Harishwaran18/NLP-for-Robotics">NLP for Robotics</a></h3><p>Offline voice-controlled robot built for the CARE Open House Expo: Vosk speech recognition, pyttsx3 spoken replies and Arduino motion over serial. No cloud, no API keys.</p><p class="tags">Python · Vosk · Arduino</p></article>
+<article class="proj"><h3><a href="https://github.com/Harishwaran18/Skin-Diseases-Classification">SkinCare AI</a></h3><p>AI-assisted skin-health monitoring with symptom tracking, trigger analysis, image screening with honest uncertainty thresholds, and doctor-friendly PDF reports. Screening tool, not a diagnosis.</p><p class="tags">FastAPI · React · PyTorch</p></article>
+<article class="proj"><h3><a href="https://github.com/Harishwaran18/AI-Crop-Monitoring">AI Crop Monitoring</a></h3><p>Crop health, soil condition and pest-risk monitoring from multispectral imagery. Built for Smart India Hackathon 2025.</p><p class="tags">Python · SIH 2025</p></article>
+<article class="proj"><h3><a href="https://github.com/Harishwaran18/Unichip">Unichip</a></h3><p>Verification-first hardware engineering for VLSI, PCB layout and 3D CAD — every claim checked by a real EDA/CAD tool.</p><p class="tags">VLSI · EDA · Python</p></article>
 </div></section>
 
-<section class="reveal" id="skills"><div class="sec-head"><span class="no">03</span><h2>Technical Skills</h2></div>
-<p class="sub">A toolkit spanning bare-metal firmware, vehicle networks and machine perception.</p>
+<section id="skills"><h2>Skills</h2>
 <div class="skills">
-<div class="skill"><h3>Embedded Systems</h3><div class="tags"><span class="tag">C</span><span class="tag">Embedded C</span><span class="tag">STM32F401</span><span class="tag">ESP32</span><span class="tag">PIC16F877A</span><span class="tag">TI TMS320F28335</span><span class="tag">mmWave Radar</span><span class="tag">UART / SPI / I2C</span></div></div>
-<div class="skill"><h3>Automotive &amp; Robotics</h3><div class="tags"><span class="tag">ROS 2 Humble</span><span class="tag">CARLA</span><span class="tag">SocketCAN</span><span class="tag">CAN ISO 11898</span><span class="tag">SAE-J1850 CRC-8</span><span class="tag">PCL</span><span class="tag">Eigen3</span></div></div>
-<div class="skill"><h3>Programming</h3><div class="tags"><span class="tag">C++17</span><span class="tag">Python</span><span class="tag">Bash</span><span class="tag">CMake</span><span class="tag">colcon</span><span class="tag">Git</span><span class="tag">Docker</span><span class="tag">Linux</span></div></div>
-<div class="skill"><h3>AI &amp; Vision</h3><div class="tags"><span class="tag">OpenCV</span><span class="tag">YOLO</span><span class="tag">3D LiDAR</span><span class="tag">PyTorch</span><span class="tag">TensorFlow</span><span class="tag">MATLAB</span></div></div>
-<div class="skill"><h3>Tools &amp; Debugging</h3><div class="tags"><span class="tag">STM32CubeIDE</span><span class="tag">STM32CubeMX</span><span class="tag">MPLAB X</span><span class="tag">ST-LINK</span><span class="tag">PICkit 3</span></div></div>
-<div class="skill"><h3>Leadership</h3><div class="tags"><span class="tag">Team Leadership</span><span class="tag">Presentations</span><span class="tag">Event Coordination</span><span class="tag">Documentation</span></div></div>
+<div class="skill"><h3>Embedded Systems</h3><p>C, Embedded C, STM32F401, ESP32, PIC16F877A, TI TMS320F28335, mmWave radar, UART / SPI / I2C</p></div>
+<div class="skill"><h3>Automotive &amp; Robotics</h3><p>ROS 2 Humble, CARLA, SocketCAN, CAN (ISO 11898), SAE-J1850 CRC-8, PCL, Eigen3</p></div>
+<div class="skill"><h3>Programming</h3><p>C++17, Python, Bash, CMake, colcon, Git, Docker, Linux</p></div>
+<div class="skill"><h3>AI &amp; Computer Vision</h3><p>OpenCV, YOLO, 3D LiDAR processing, PyTorch, TensorFlow, MATLAB</p></div>
+<div class="skill"><h3>Tools &amp; Debugging</h3><p>STM32CubeIDE, STM32CubeMX, MPLAB X, ST-LINK, PICkit 3</p></div>
+<div class="skill"><h3>Leadership</h3><p>Team leadership, technical presentations, event coordination, documentation</p></div>
 </div></section>
 
-<section class="reveal" id="achievements"><div class="sec-head"><span class="no">04</span><h2>Achievements</h2></div>
-<p class="sub">Recognition for research, competition and community work.</p>
-<div class="awards">
-<div class="award"><h3>🟢 NVIDIA Developer Program</h3><p>Official member of the NVIDIA Developer Program and NVIDIA 6G Developer Program (AI Aerial).</p></div>
-<div class="award"><h3>Patent Applied — FIRE-CV</h3><p>Co-inventor of a model-free OpenCV fire detection system with ROI filtering and anti-spoofing.</p></div>
-<div class="award"><h3>Smart India Hackathon 2025 &amp; 2026</h3><p>Team leader — problem decomposition, ROS 2 architecture, embedded integration.</p></div>
-<div class="award"><h3>Innovation Challenge — Winner</h3><p>Workshop on Innovation &amp; Entrepreneurship, CARE College of Engineering.</p></div>
-<div class="award"><h3>NSS Volunteer &amp; Coordinator</h3><p>Blood drives, outreach programs and symposium coordination.</p></div>
-</div>
-</section>
+<section id="achievements"><h2>Achievements</h2>
+<ul class="awards">
+<li><h3>NVIDIA Developer Program</h3><p>Official member of the NVIDIA Developer Program and the NVIDIA 6G Developer Program (AI Aerial).</p></li>
+<li><h3>Patent applied — FIRE-CV</h3><p>Co-inventor of a model-free, OpenCV-based fire detection system with ROI filtering and anti-spoofing.</p></li>
+<li><h3>Smart India Hackathon 2025 &amp; 2026</h3><p>Team leader — problem decomposition, ROS 2 architecture and embedded integration.</p></li>
+<li><h3>Innovation Challenge — Winner</h3><p>Workshop on Innovation &amp; Entrepreneurship, CARE College of Engineering.</p></li>
+<li><h3>NSS Volunteer &amp; Coordinator</h3><p>Blood drives, outreach programs and symposium coordination.</p></li>
+</ul></section>
 
-<section class="reveal" id="expo">
+<section id="expo">
   <div class="sec-head"><span class="no">05</span><h2>Project Expo</h2></div>
   <p class="expo-caption">"🤖 It listens. It speaks. It moves — no internet needed."</p>
   <p class="sub">Our offline voice-controlled robot at the <strong>CARE Open House Expo 2026</strong>. Speak a command and the robot recognises it fully offline with Vosk speech recognition, replies out loud with pyttsx3, and moves through an Arduino over serial — no cloud, no API keys. <a href="https://github.com/Harishwaran18/NLP-for-Robotics">View the NLP for Robotics repository ↗</a></p>
@@ -288,7 +148,7 @@ h2{font-size:clamp(2rem,4.2vw,3.2rem)}
 </section>
 
 
-<section class="reveal" id="skincare">
+<section id="skincare">
   <div class="sec-head"><span class="no">06</span><h2>SkinCare AI Presentation</h2></div>
   <p class="expo-caption">"🩺 AI that cares, honestly."</p>
   <p class="sub">Presenting <strong>SkinCare AI</strong> — AI-assisted skin-health monitoring with 8-dimension symptom tracking, trigger analysis, treatment adherence, AI image screening with honest uncertainty, Green/Yellow/Red risk levels and doctor-friendly PDF reports. A screening and monitoring tool, never a diagnosis. Built with FastAPI, React and PyTorch. <a href="https://github.com/Harishwaran18/Skin-Diseases-Classification">View the Skin Diseases Classification repository ↗</a></p>
@@ -300,7 +160,7 @@ h2{font-size:clamp(2rem,4.2vw,3.2rem)}
 </section>
 
 
-<section class="reveal" id="sih">
+<section id="sih">
   <div class="sec-head"><span class="no">07</span><h2>Smart India Hackathon 2026</h2></div>
   <p class="expo-caption">"🏆 Team Technical Troops, on stage with LiDAR."</p>
   <p class="sub">Leading <strong>Team Technical Troops</strong> at Smart India Hackathon 2026 — problem statement <strong>SIH26053: Adaptive Variable Resolution 2.5D LiDAR Mapping for Dynamic Environment Perception</strong>, theme Transportation &amp; Logistics. CPU-based variable-resolution mapping with depth-aware segmentation, built to perceive dynamic environments in real time. <a href="https://github.com/Harishwaran18/Fovea-Lidar">View the Fovea-Lidar repository ↗</a></p>
@@ -310,7 +170,7 @@ h2{font-size:clamp(2rem,4.2vw,3.2rem)}
   <div class="tags" style="margin-top:22px"><span class="tag">SIH 2026</span><span class="tag">Team Leader</span><span class="tag">LiDAR</span><span class="tag">2.5D Mapping</span><span class="tag">Transportation &amp; Logistics</span></div>
 </section>
 
-<section class="reveal" id="seminars">
+<section id="seminars">
   <div class="sec-head"><span class="no">08</span><h2>Seminars &amp; Presentations</h2></div>
   <p class="expo-caption">"🎤 Teaching what I build."</p>
   <p class="sub">Sharing knowledge beyond the lab — presenting technical topics to classmates and faculty, breaking down complex systems into clear, practical explanations.</p>
@@ -323,7 +183,7 @@ h2{font-size:clamp(2rem,4.2vw,3.2rem)}
 </section>
 
 
-<section class="reveal" id="lab">
+<section id="lab">
   <div class="sec-head"><span class="no">09</span><h2>Lab Demonstrations &amp; Evaluations</h2></div>
   <p class="expo-caption">"🔬 Where theory meets the bench."</p>
   <p class="sub">Hands-on project demonstrations and faculty evaluations in the ECE laboratory at CARE College of Engineering — explaining working systems live, answering questions on design choices, and defending results with data.</p>
@@ -336,33 +196,20 @@ h2{font-size:clamp(2rem,4.2vw,3.2rem)}
 
 
 
-<section class="reveal" id="contact-form"><div class="sec-head"><span class="no">10</span><h2>Contact Me</h2></div>
-<p class="sub">Have a role, internship or project in mind? Send a message — it opens in your email app, addressed to me.</p>
-<form class="contact-form" onsubmit="sendMail(event)">
-<label for="cf-name">Your name</label><input id="cf-name" required placeholder="Your name">
-<label for="cf-subject">Subject</label><input id="cf-subject" required placeholder="Internship / role / project enquiry">
-<label for="cf-msg">Message</label><textarea id="cf-msg" rows="5" required placeholder="Hi Harishwaran, ..."></textarea>
-<button class="btn primary" type="submit" style="margin-top:20px">Send Message</button>
+
+
+<section id="contact"><h2>Contact</h2>
+<p class="sub">Open to embedded, automotive and robotics roles and internships. I usually reply within a day.</p>
+<form onsubmit="sendMail(event)">
+<label for="cf-name">Your name</label><input id="cf-name" required>
+<label for="cf-subject">Subject</label><input id="cf-subject" required>
+<label for="cf-msg">Message</label><textarea id="cf-msg" rows="5" required></textarea>
+<button type="submit">Send message</button>
 </form></section>
 
-<div class="contact">
-<h2>Let's build something that moves safely</h2>
-<p>Open to Embedded, Automotive and Robotics roles and internships. I reply within a day.</p>
-<div class="cta" style="justify-content:center">
-<a class="btn primary" href="Harishwaran_B_Resume_Single_Page.pdf">Download Resume</a>
-<a class="btn" href="https://www.linkedin.com/in/harishwaran-baskaran-b5364a252">LinkedIn</a>
-<a class="btn" href="https://github.com/Harishwaran18">GitHub</a>
-<a class="btn" href="https://x.com/Harishwaran1826">Follow on X</a>
-</div></div>
-
+<footer><span>© 2026 Harishwaran B · Tiruchirappalli, Tamil Nadu, India</span><span><a href="https://github.com/Harishwaran18">GitHub</a> · <a href="https://www.linkedin.com/in/harishwaran-baskaran-b5364a252">LinkedIn</a> · <a href="https://x.com/Harishwaran1826">X</a></span></footer>
 </div>
-<div class="footer-band"><div class="wrap"><div class="foot-row"><span>© 2026 Harishwaran B · Tiruchirappalli, Tamil Nadu, India</span><span>Hosted free on GitHub Pages</span></div><div class="watermark">HARISHWARAN</div></div></div>
 <script>
 function sendMail(e){e.preventDefault();var n=document.getElementById('cf-name').value,s=document.getElementById('cf-subject').value,m=document.getElementById('cf-msg').value;location.href='mailto:harishwaran1826@gmail.com?subject='+encodeURIComponent(s)+'&body='+encodeURIComponent(m+'\n\n— '+n);}
-var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("visible");io.unobserve(e.target);}});},{threshold:.08});document.querySelectorAll(".reveal").forEach(function(el){io.observe(el);});
-var holo=document.getElementById('holo');
-if(holo){var stage=holo.parentElement;
-stage.addEventListener('mousemove',function(e){var r=stage.getBoundingClientRect();var x=(e.clientX-r.left)/r.width-.5;var y=(e.clientY-r.top)/r.height-.5;holo.style.transform='rotateY('+(x*22)+'deg) rotateX('+(-y*16)+'deg)';});
-stage.addEventListener('mouseleave',function(){holo.style.transform='rotateY(0deg) rotateX(0deg)';});}
 </script>
 </body></html>
