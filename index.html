@@ -101,6 +101,49 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 .watermark{font-family:Georgia,serif;font-weight:700;font-size:clamp(3.4rem,11.6vw,10.5rem);line-height:.86;text-align:center;white-space:nowrap;letter-spacing:.01em;color:transparent;-webkit-text-stroke:1.5px rgba(255,178,36,.75);text-shadow:0 0 22px rgba(231,111,0,.45),0 0 60px rgba(23,92,211,.35);animation:glow 3.2s ease-in-out infinite alternate;user-select:none}
 @keyframes glow{from{text-shadow:0 0 12px rgba(231,111,0,.35),0 0 34px rgba(23,92,211,.25)}to{text-shadow:0 0 30px rgba(255,178,36,.85),0 0 84px rgba(23,92,211,.55)}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+/* ===== DARK THEME — editorial console ===== */
+:root{--ink:#f5f5f2;--muted:#9c9ca5;--line:#23232b;--bg:#050506;--soft:#0b0b0e;--accent:#2e3dff;--navy:#0a0d24}
+body{background:#050506;color:#f5f5f2}
+header{background:rgba(5,5,6,.94)}
+header:before{content:"";display:block;height:2px;background:#2e3dff}
+.brand span{background:linear-gradient(90deg,#f5f5f2,#4d5cff,#f5f5f2);background-size:220% auto;-webkit-background-clip:text;background-clip:text;color:transparent}
+.nav nav{border:1px solid var(--line);gap:0}
+.nav nav a{padding:9px 15px;border-right:1px solid var(--line);color:#9c9ca5}
+.nav nav a:last-child{border-right:none}
+.resume-btn{background:#2e3dff}
+.hero{background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1px);background-size:26px 26px;position:relative}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(640px 340px at 30% 0%,rgba(46,61,255,.24),transparent 70%);pointer-events:none}
+.eyebrow{color:#4d5cff;font-family:ui-monospace,Consolas,monospace}
+.hero-name{background:linear-gradient(92deg,#f5f5f2 25%,#4d5cff 50%,#f5f5f2 75%);background-size:220% auto;-webkit-background-clip:text;background-clip:text;color:transparent}
+h1{color:#f5f5f2}
+.btn{background:transparent;color:#f5f5f2;border-color:#33333c}
+.btn.primary{background:#2e3dff;border-color:#2e3dff;color:#fff}
+.profile-card{background:#0b0b0e;border:1px solid var(--line)}
+.profile-card img{border-color:#2e3dff;box-shadow:0 0 34px rgba(46,61,255,.55)}
+.metric{background:#0b0b0e}.metric b{color:#f5f5f2;font-family:Georgia,serif;font-weight:500}
+.sec-head .no{font-family:ui-monospace,Consolas,monospace;color:#4d5cff;font-style:normal}
+.org{color:#4d5cff}
+.proj,.skill,.award,.gallery figure,.contact-form{background:#0b0b0e;border-color:var(--line)}
+.proj h3 a{color:#f5f5f2}
+.tag{background:transparent;border:1px solid var(--line);color:#9c9ca5;font-family:ui-monospace,Consolas,monospace}
+.award{border-left-color:#2e3dff}
+.contact{background:radial-gradient(700px 380px at 20% 0%,rgba(46,61,255,.30),#07070a 70%);border:1px solid var(--line)}
+.contact-form input,.contact-form textarea{background:#07070a;border-color:#33333c;color:#fff}
+a{color:#8b96ff}
+/* 3D hologram portrait */
+.holo-section{text-align:center}
+.holo-stage{perspective:1100px;display:flex;justify-content:center;padding:30px 0 10px}
+.holo{position:relative;width:min(380px,86vw);transform-style:preserve-3d;transition:transform .25s ease-out}
+.holo img{width:100%;display:block;border:1px solid rgba(77,92,255,.65);box-shadow:0 0 44px rgba(46,61,255,.55),0 30px 70px rgba(0,0,0,.7);filter:contrast(1.06) saturate(.92)}
+.holo:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(77,92,255,.10) 0 2px,transparent 2px 5px);pointer-events:none;z-index:2}
+.holo:after{content:"";position:absolute;left:0;right:0;height:64px;top:-64px;background:linear-gradient(180deg,transparent,rgba(77,92,255,.35),transparent);animation:scan 3.6s linear infinite;z-index:3;pointer-events:none}
+@keyframes scan{to{transform:translateY(640px)}}
+.holo-ring{position:absolute;left:50%;bottom:-34px;width:300px;height:64px;transform:translateX(-50%) rotateX(72deg);border:2px solid rgba(16,217,163,.8);border-radius:50%;box-shadow:0 0 30px rgba(16,217,163,.65),inset 0 0 24px rgba(16,217,163,.4);animation:ringpulse 2.6s ease-in-out infinite}
+@keyframes ringpulse{0%,100%{opacity:.65}50%{opacity:1}}
+.holo-tag{position:absolute;z-index:4;font-family:ui-monospace,Consolas,monospace;font-size:.76rem;color:#d7d7de;background:rgba(7,7,10,.88);border:1px solid #2c2c38;padding:6px 11px;transform:translateZ(46px);white-space:nowrap}
+.holo-caption{font-family:ui-monospace,Consolas,monospace;color:#62626b;font-size:.85rem;margin-top:56px}
+.watermark{-webkit-text-stroke:1.5px rgba(77,92,255,.85);text-shadow:0 0 24px rgba(46,61,255,.6),0 0 70px rgba(46,61,255,.35)}
 </style></head><body>
 <header><div class="wrap nav">
 <a class="brand" href="#"><img src="profile.jpg" alt="Harishwaran B"><span>Harishwaran B</span></a>
@@ -149,6 +192,21 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 <div class="exp-row"><p class="when">2024 – 2028</p><div><h3>B.E. Electronics and Communication Engineering</h3><p class="org">CARE College of Engineering</p></div><p>CGPA 7.85/10. NIELIT Calicut Emerging Technologies; LinkedIn Learning — AI Engineering, Embedded Systems.</p></div>
 </div></section>
 
+
+<section class="reveal holo-section" id="portrait">
+<div class="sec-head" style="justify-content:center"><span class="no">[ * ]</span><h2>Is this who you need?</h2></div>
+<p class="sub" style="margin:0 auto 10px">Move your mouse over the hologram — it follows you in 3D.</p>
+<div class="holo-stage"><div class="holo" id="holo">
+<img src="portrait-bw.jpg" alt="3D hologram portrait of Harishwaran B">
+<span class="holo-tag" style="left:-18px;top:16%">/ explorer mindset</span>
+<span class="holo-tag" style="right:-18px;top:38%">/ vision — LiDAR · OpenCV</span>
+<span class="holo-tag" style="left:-18px;top:62%">/ builder — ROS 2 · STM32</span>
+<span class="holo-tag" style="right:-18px;top:82%">/ 🟢 NVIDIA Developer</span>
+<div class="holo-ring"></div>
+</div></div>
+<p class="holo-caption">HARISHWARAN B · HOLOGRAM v1.0 · TIRUCHIRAPPALLI</p>
+</section>
+
 <section class="reveal" id="projects"><div class="sec-head"><span class="no">02</span><h2>Selected Projects</h2></div>
 <p class="sub">Systems designed, built and tested end to end — from sensor data to safety-critical actuation.</p>
 <div class="projects">
@@ -180,7 +238,6 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 <div class="award"><h3>Innovation Challenge — Winner</h3><p>Workshop on Innovation &amp; Entrepreneurship, CARE College of Engineering.</p></div>
 <div class="award"><h3>NSS Volunteer &amp; Coordinator</h3><p>Blood drives, outreach programs and symposium coordination.</p></div>
 </div>
-<img class="portrait" src="portrait-bw.jpg" alt="Harishwaran B" loading="lazy">
 </section>
 
 <section class="reveal" id="expo">
@@ -268,5 +325,9 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 <script>
 function sendMail(e){e.preventDefault();var n=document.getElementById('cf-name').value,s=document.getElementById('cf-subject').value,m=document.getElementById('cf-msg').value;location.href='mailto:harishwaran1826@gmail.com?subject='+encodeURIComponent(s)+'&body='+encodeURIComponent(m+'\n\n— '+n);}
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("visible");io.unobserve(e.target);}});},{threshold:.08});document.querySelectorAll(".reveal").forEach(function(el){io.observe(el);});
+var holo=document.getElementById('holo');
+if(holo){var stage=holo.parentElement;
+stage.addEventListener('mousemove',function(e){var r=stage.getBoundingClientRect();var x=(e.clientX-r.left)/r.width-.5;var y=(e.clientY-r.top)/r.height-.5;holo.style.transform='rotateY('+(x*22)+'deg) rotateX('+(-y*16)+'deg)';});
+stage.addEventListener('mouseleave',function(){holo.style.transform='rotateY(0deg) rotateX(0deg)';});}
 </script>
 </body></html>
