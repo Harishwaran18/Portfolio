@@ -47,6 +47,15 @@ h2{font-size:1.7rem;letter-spacing:-.015em;margin-bottom:8px;font-weight:720}
 .proj h3{font-size:1.06rem;margin-bottom:8px}.proj h3 a{color:var(--text)}
 .proj p{color:var(--muted);font-size:.95rem}
 .tags{color:var(--muted);font-size:.84rem;margin-top:14px;font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
+.domain-nav{display:flex;flex-wrap:wrap;gap:10px;margin:-14px 0 8px}
+.domain-nav a{border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:.88rem;font-weight:600;color:var(--muted);background:var(--soft)}
+.domain-nav a:hover{text-decoration:none;border-color:#b6c0d1;color:var(--text)}
+.domain{margin-top:52px;scroll-margin-top:96px}
+.domain-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-top:2px solid var(--navy);padding-top:22px}
+.domain-head h3{font-size:1.3rem;letter-spacing:-.01em}
+.domain-head .count{color:var(--muted);font-family:ui-monospace,Consolas,monospace;font-size:.85rem}
+.domain .domain-sub{color:var(--muted);margin:6px 0 24px}
+.domain .more-list{margin-top:26px}
 .more-projects{margin-top:44px}
 .more-projects h3{font-size:1.15rem;margin-bottom:6px}
 .more-projects .sub{margin-bottom:18px}
@@ -142,42 +151,62 @@ footer{border-top:1px solid var(--line);margin-top:80px;padding:30px 0 44px;colo
 </div></section>
 
 <section id="projects"><h2>Projects</h2>
-<p class="sub">12 featured projects across autonomous driving, LiDAR perception, 5G/6G wireless, robotics and applied AI — plus every other public project below. All code is public on GitHub.</p>
+<p class="sub">27 public projects, organised by domain — autonomous driving, wireless, robotics and hardware, applied AI, and software platforms. All code is public on GitHub.</p>
+<div class="domain-nav"><a href="#domain-adas">Autonomous Driving &amp; ADAS</a><a href="#domain-wireless">Wireless, 5G &amp; 6G</a><a href="#domain-robotics-hardware">Robotics, Embedded &amp; Hardware</a><a href="#domain-ai-vision">AI &amp; Computer Vision</a><a href="#domain-platforms-tools">Platforms, Tools &amp; Agents</a></div>
+<div class="domain" id="domain-adas"><div class="domain-head"><h3>Autonomous Driving &amp; ADAS</h3><span class="count">5 projects</span></div><p class="domain-sub">Perception, planning and safety systems for self-driving vehicles.</p>
 <div class="projects">
 <article class="proj"><h3><a href="https://github.com/Harishwaran18/Final-Year-Project">Autonomous Emergency Braking Stack</a></h3><p>6-package ROS 2 Humble workspace in C++17: 3D LiDAR perception, ground removal, Euclidean clustering, Extended Kalman Filter tracking, and a 4-stage time-to-collision state machine at 50 Hz sending brake commands over virtual CAN with rolling counters and SAE-J1850 CRC-8.</p><p class="tags">ROS 2 · C++17 · LiDAR · CAN</p></article>
 <article class="proj"><h3><a href="https://github.com/Harishwaran18/Intelligent-Adaptive-Cruise-Control-Using-Model-Predictive-Control">Intelligent Adaptive Cruise Control</a></h3><p>Validated adaptive cruise control built around constrained Model Predictive Control in MATLAB/Octave, wrapped in a generated Simulink model and ported to C++ for real-time evaluation.</p><p class="tags">MATLAB · Simulink · MPC · C++</p></article>
 <article class="proj"><h3><a href="https://github.com/Harishwaran18/Fovea-Lidar">Adaptive 2.5D LiDAR Mapping</a></h3><p>CPU-based variable-resolution 2.5D mapping with depth-aware segmentation for dynamic environment perception. Smart India Hackathon 2026, problem statement SIH26053.</p><p class="tags">Python · LiDAR · SIH 2026</p></article>
 <article class="proj"><h3><a href="https://github.com/Harishwaran18/Pia-Automonous-Driving">PIA Autonomous Driving</a></h3><p>Prior-Informed Adaptation: a PyTorch sim-to-real pipeline for autonomous racing using a probabilistic ensemble world model, MPPI planning and online few-shot adaptation.</p><p class="tags">PyTorch · Sim-to-Real · MPPI</p></article>
 <article class="proj"><h3><a href="https://github.com/Harishwaran18/Trustlayer">TrustLayer</a></h3><p>Real-time, per-pixel out-of-distribution detection head that can sit on any computer-vision pipeline, so perception knows when it should not trust itself.</p><p class="tags">Python · Computer Vision · Safety</p></article>
+</div>
+</div>
+<div class="domain" id="domain-wireless"><div class="domain-head"><h3>Wireless, 5G &amp; 6G</h3><span class="count">2 projects</span></div><p class="domain-sub">Next-generation wireless links, beam management and channel feedback.</p>
+<div class="projects">
 <article class="proj"><h3><a href="https://github.com/Harishwaran18/Blockwatch">Blockwatch</a></h3><p>Proactive 28 GHz mmWave blockage prediction and beam-failure avoidance for next-generation wireless links.</p><p class="tags">Python · mmWave · 6G</p></article>
 <article class="proj"><h3><a href="https://github.com/Harishwaran18/CSI-Codec">CSI-Codec</a></h3><p>Reproducible neural CSI-feedback compression for 5G NR massive MIMO, with an open 3GPP TS 38.214 Type-II codebook and real arithmetic-coded bitstreams.</p><p class="tags">Python · 5G NR · Massive MIMO</p></article>
+</div>
+</div>
+<div class="domain" id="domain-robotics-hardware"><div class="domain-head"><h3>Robotics, Embedded &amp; Hardware</h3><span class="count">5 projects</span></div><p class="domain-sub">Robots, firmware, VLSI/PCB engineering and lab hardware systems.</p>
+<div class="projects">
 <article class="proj"><h3><a href="https://github.com/Harishwaran18/NLP-for-Robotics">NLP for Robotics</a></h3><p>Offline voice-controlled robot built for the CARE Open House Expo: Vosk speech recognition, pyttsx3 spoken replies and Arduino motion over serial. No cloud, no API keys.</p><p class="tags">Python · Vosk · Arduino</p></article>
 <article class="proj"><h3><a href="https://github.com/Harishwaran18/Unichip">Unichip</a></h3><p>Verification-first hardware engineering for VLSI, PCB layout and 3D CAD — every claim checked by a real EDA/CAD tool.</p><p class="tags">VLSI · EDA · Python</p></article>
+</div>
+<ul class="more-list">
+<li><a href="https://github.com/Harishwaran18/Component-tracking-system">Circuit — ECE Lab Component Tracking ↗</a><p>Replaces paper registers in an ECE lab: QR labels, role-based access, overdue alerts and a full audit trail for every component.</p></li>
+<li><a href="https://github.com/Harishwaran18/Blockchain-Verified-IoT-System-to-Prevent-Data-Falsification-in-Vaccine-Transport">Blockchain-Verified Vaccine Cold Chain ↗</a><p>IoT cold-chain telemetry for vaccine transport that prevents temperature-data falsification.</p></li>
+<li><a href="https://github.com/Harishwaran18/Verbose-Eureka">Verbose Eureka ↗</a><p>Real-time presence monitoring for museums and galleries, written in C++.</p></li>
+</ul>
+</div>
+<div class="domain" id="domain-ai-vision"><div class="domain-head"><h3>AI &amp; Computer Vision</h3><span class="count">6 projects</span></div><p class="domain-sub">Applied AI for health, agriculture and intelligent perception.</p>
+<div class="projects">
 <article class="proj"><h3><a href="https://github.com/Harishwaran18/Skin-Diseases-Classification">SkinCare AI</a></h3><p>AI-assisted skin-health monitoring with symptom tracking, trigger analysis, image screening with honest uncertainty thresholds, and doctor-friendly PDF reports. Screening tool, not a diagnosis.</p><p class="tags">FastAPI · React · PyTorch</p></article>
 <article class="proj"><h3><a href="https://github.com/Harishwaran18/AI-Crop-Monitoring">AI Crop Monitoring</a></h3><p>Crop health, soil condition and pest-risk monitoring from multispectral imagery fused with micro-climate sensors, built for Smart India Hackathon 2025 (SIH25099).</p><p class="tags">Python · SIH 2025</p></article>
-<article class="proj"><h3><a href="https://github.com/Harishwaran18/Agentic-OS">Agentic OS</a></h3><p>Agentic execution and heterogeneous environment runtime — a cross-platform core for running AI agents across different systems.</p><p class="tags">Python · AI Agents · Runtime</p></article>
 </div>
-<div class="more-projects">
-<h3>More projects on GitHub</h3>
-<p class="sub">The rest of my public work — tools, platforms and experiments.</p>
 <ul class="more-list">
-<li><a href="https://github.com/Harishwaran18/Supreme-Palm-Tree">Supreme Palm Tree ↗</a><p>Control an Android phone from a laptop — screen mirroring, notifications, calls, SMS and files over ADB.</p></li>
-<li><a href="https://github.com/Harishwaran18/Component-tracking-system">Circuit — ECE Lab Component Tracking ↗</a><p>Replaces paper registers in an ECE lab: QR labels, role-based access, overdue alerts and a full audit trail for every component.</p></li>
 <li><a href="https://github.com/Harishwaran18/Brain-Diseases-Classification">Brain Diseases Classification ↗</a><p>Production-grade PyTorch framework for 3D neurodegenerative brain reconstruction and computational evaluation.</p></li>
 <li><a href="https://github.com/Harishwaran18/Super-Octo-Pancake">Surgical Tool Tracking ↗</a><p>Real-time occlusion-resilient surgical tool tracking with Transformer re-identification and intraoperative instrument counting.</p></li>
-<li><a href="https://github.com/Harishwaran18/Verbose-Eureka">Verbose Eureka ↗</a><p>Real-time presence monitoring for museums and galleries, written in C++.</p></li>
-<li><a href="https://github.com/Harishwaran18/Blockchain-Verified-IoT-System-to-Prevent-Data-Falsification-in-Vaccine-Transport">Blockchain-Verified Vaccine Cold Chain ↗</a><p>IoT cold-chain telemetry for vaccine transport that prevents temperature-data falsification.</p></li>
+<li><a href="https://github.com/Harishwaran18/2D-Conversion">2D Conversion ↗</a><p>Turns brain scans into 2D drawing sheets and 3D-printable models, entirely in the browser.</p></li>
 <li><a href="https://github.com/Harishwaran18/Tamilgpt">TamilGPT ↗</a><p>Tamil-first, offline-capable guidance for everyday decisions in Tamil Nadu.</p></li>
+</ul>
+</div>
+<div class="domain" id="domain-platforms-tools"><div class="domain-head"><h3>Platforms, Tools &amp; Agents</h3><span class="count">9 projects</span></div><p class="domain-sub">Software products, developer tools and AI-agent infrastructure.</p>
+<div class="projects">
+<article class="proj"><h3><a href="https://github.com/Harishwaran18/Agentic-OS">Agentic OS</a></h3><p>Agentic execution and heterogeneous environment runtime — a cross-platform core for running AI agents across different systems.</p><p class="tags">Python · AI Agents · Runtime</p></article>
+</div>
+<ul class="more-list">
+<li><a href="https://github.com/Harishwaran18/Supreme-Palm-Tree">Supreme Palm Tree ↗</a><p>Control an Android phone from a laptop — screen mirroring, notifications, calls, SMS and files over ADB.</p></li>
 <li><a href="https://github.com/Harishwaran18/Around-U">AroundU ↗</a><p>Cross-college event platform where students discover and apply to fests, hackathons and workshops at any college.</p></li>
 <li><a href="https://github.com/Harishwaran18/BillSense-">BillSense ↗</a><p>Full-stack bill and subscription auditor that flags duplicate lines, junk fees and zombie add-ons in statements.</p></li>
-<li><a href="https://github.com/Harishwaran18/2D-Conversion">2D Conversion ↗</a><p>Turns brain scans into 2D drawing sheets and 3D-printable models, entirely in the browser.</p></li>
 <li><a href="https://github.com/Harishwaran18/Code-Shield">Code Shield ↗</a><p>Secure AI-powered collaborative coding platform with vulnerability scanning and ML-based activity monitoring.</p></li>
 <li><a href="https://github.com/Harishwaran18/Smart-Survey-Tool">Smart Survey Tool ↗</a><p>AI-powered survey collection, analytics and insight platform.</p></li>
 <li><a href="https://github.com/Harishwaran18/CTB-Trading">CTB Trading ↗</a><p>Real-time multi-market signal engine for crypto, forex and stocks, with every signal outcome tracked.</p></li>
 <li><a href="https://github.com/Harishwaran18/SRM-workshop">SRM Workshop ↗</a><p>Production-shaped full-stack project built for SRM Institute of Science and Technology, Vadapalani campus.</p></li>
 <li><a href="https://github.com/Harishwaran18/My-Thoughts">My Thoughts ↗</a><p>Single-page personal blog built with Flask, Markdown and SQLite.</p></li>
 </ul>
-</div></section>
+</div>
+</section>
 
 <section id="skills"><h2>Skills</h2>
 <div class="skills">
