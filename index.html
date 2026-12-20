@@ -78,9 +78,32 @@ h2{font-family:Georgia,serif;font-weight:600;font-size:clamp(1.8rem,3.6vw,2.5rem
 .contact .btn.primary{background:var(--accent);border-color:var(--accent)}
 footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);font-size:.92rem;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media(max-width:880px){.hero{grid-template-columns:1fr}.exp-row{grid-template-columns:1fr;gap:8px}.contact{padding:36px 22px}}
+
+/* designer animations */
+.brand span{background:linear-gradient(90deg,#14213d,#e76f00,#175cd3,#14213d);background-size:220% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 5s linear infinite;font-size:1.12rem}
+@keyframes shine{to{background-position:220% center}}
+.hero-name{font-family:Georgia,serif;font-size:clamp(2.6rem,6vw,4.4rem);line-height:1.05;font-weight:700;background:linear-gradient(92deg,#0f1e3d 20%,#e76f00 45%,#175cd3 65%,#0f1e3d 90%);background-size:220% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite;margin:10px 0 6px}
+.hero-name em{font-style:italic}
+.profile-card{transition:transform .35s,box-shadow .35s}
+.profile-card:hover{transform:translateY(-6px);box-shadow:0 24px 48px rgba(15,30,61,.28)}
+.profile-card img{animation:floaty 5s ease-in-out infinite}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.btn{transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(20,33,61,.16);text-decoration:none}
+.proj,.award,.skill,.gallery figure{transition:transform .25s,box-shadow .25s}
+.proj:hover,.award:hover,.skill:hover,.gallery figure:hover{transform:translateY(-5px);box-shadow:0 18px 36px rgba(20,33,61,.13)}
+.gallery img{transition:transform .5s}
+.gallery figure:hover img{transform:scale(1.05)}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:none}
+.footer-band{background:#070d1f;margin-top:10px;padding:34px 0 0;overflow:hidden}
+.footer-band .foot-row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:#8fa5c8;font-size:.92rem;padding-bottom:22px}
+.watermark{font-family:Georgia,serif;font-weight:700;font-size:clamp(3.4rem,11.6vw,10.5rem);line-height:.86;text-align:center;white-space:nowrap;letter-spacing:.01em;color:transparent;-webkit-text-stroke:1.5px rgba(255,178,36,.75);text-shadow:0 0 22px rgba(231,111,0,.45),0 0 60px rgba(23,92,211,.35);animation:glow 3.2s ease-in-out infinite alternate;user-select:none}
+@keyframes glow{from{text-shadow:0 0 12px rgba(231,111,0,.35),0 0 34px rgba(23,92,211,.25)}to{text-shadow:0 0 30px rgba(255,178,36,.85),0 0 84px rgba(23,92,211,.55)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style></head><body>
 <header><div class="wrap nav">
-<a class="brand" href="#"><img src="profile.jpg" alt="Harishwaran B">Harishwaran B</a>
+<a class="brand" href="#"><img src="profile.jpg" alt="Harishwaran B"><span>Harishwaran B</span></a>
 <nav><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#expo">Expo</a><a href="#contact-form">Contact</a>
 <a href="https://github.com/Harishwaran18">GitHub</a><a href="https://www.linkedin.com/in/harishwaran-baskaran-b5364a252">LinkedIn</a><a href="https://x.com/Harishwaran1826">X</a>
 <a class="resume-btn" href="Harishwaran_B_Resume_Single_Page.pdf">Resume</a></nav>
@@ -89,6 +112,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 <div class="hero">
 <div>
 <p class="eyebrow">Embedded Systems · Automotive Software · ADAS</p>
+<p class="hero-name">Harishwaran <em>B</em></p>
 <h1>Engineering vehicles that perceive, decide and act safely</h1>
 <p class="lead">I'm Harishwaran, a pre-final year ECE student at CARE College of Engineering and a techie who loves exploring new technology. I build ROS 2 LiDAR perception, STM32 firmware and safety-critical braking logic — and I test everything on real data before calling it done.</p>
 <div class="cta"><a class="btn primary" href="#projects">View Projects</a><a class="btn" href="Harishwaran_B_Resume_Single_Page.pdf">Download Resume</a><a class="btn" href="#contact-form">Contact Me</a></div>
@@ -108,14 +132,14 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 </div>
 </div>
 
-<div class="metrics">
+<div class="metrics reveal">
 <div class="metric"><b>27+</b><span>GitHub repositories</span></div>
 <div class="metric"><b>50 Hz</b><span>AEB decision loop</span></div>
 <div class="metric"><b>1</b><span>Patent applied (FIRE-CV)</span></div>
 <div class="metric"><b>2×</b><span>Smart India Hackathon leader</span></div>
 </div>
 
-<section id="experience"><div class="sec-head"><span class="no">01</span><h2>Experience</h2></div>
+<section class="reveal" id="experience"><div class="sec-head"><span class="no">01</span><h2>Experience</h2></div>
 <p class="sub">Internships and training across space technology, autonomous drones and engineering.</p>
 <div class="exp">
 <div class="exp-row"><p class="when">Jun – Jul 2026</p><div><h3>Summer Internship &amp; Technical Training</h3><p class="org">India Space Lab</p></div><p>Drone technology, CanSat &amp; CubeSat programs, rocketry, remote sensing &amp; GIS, disaster management.</p></div>
@@ -125,7 +149,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 <div class="exp-row"><p class="when">2024 – 2028</p><div><h3>B.E. Electronics and Communication Engineering</h3><p class="org">CARE College of Engineering</p></div><p>CGPA 7.85/10. NIELIT Calicut Emerging Technologies; LinkedIn Learning — AI Engineering, Embedded Systems.</p></div>
 </div></section>
 
-<section id="projects"><div class="sec-head"><span class="no">02</span><h2>Selected Projects</h2></div>
+<section class="reveal" id="projects"><div class="sec-head"><span class="no">02</span><h2>Selected Projects</h2></div>
 <p class="sub">Systems designed, built and tested end to end — from sensor data to safety-critical actuation.</p>
 <div class="projects">
 <article class="proj"><h3><a href="https://github.com/Harishwaran18/Final-Year-Project">Autonomous Emergency Braking Stack ↗</a></h3><p>6-package ROS 2 Humble workspace in C++17: 3D LiDAR perception, ground removal, Euclidean clustering, EKF tracking, 50 Hz time-to-collision state machine, CAN brake commands with rolling counters and SAE-J1850 CRC-8.</p><div class="tags"><span class="tag">ROS 2</span><span class="tag">C++17</span><span class="tag">LiDAR</span><span class="tag">CAN</span></div></article>
@@ -136,7 +160,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 <article class="proj"><h3><a href="https://github.com/Harishwaran18/Unichip">Unichip ↗</a></h3><p>Verification-first hardware engineering for VLSI, PCB and 3D CAD — every claim checked by a real EDA/CAD tool.</p><div class="tags"><span class="tag">VLSI</span><span class="tag">EDA</span><span class="tag">Python</span></div></article>
 </div></section>
 
-<section id="skills"><div class="sec-head"><span class="no">03</span><h2>Technical Skills</h2></div>
+<section class="reveal" id="skills"><div class="sec-head"><span class="no">03</span><h2>Technical Skills</h2></div>
 <p class="sub">A toolkit spanning bare-metal firmware, vehicle networks and machine perception.</p>
 <div class="skills">
 <div class="skill"><h3>Embedded Systems</h3><div class="tags"><span class="tag">C</span><span class="tag">Embedded C</span><span class="tag">STM32F401</span><span class="tag">ESP32</span><span class="tag">PIC16F877A</span><span class="tag">TI TMS320F28335</span><span class="tag">mmWave Radar</span><span class="tag">UART / SPI / I2C</span></div></div>
@@ -147,7 +171,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 <div class="skill"><h3>Leadership</h3><div class="tags"><span class="tag">Team Leadership</span><span class="tag">Presentations</span><span class="tag">Event Coordination</span><span class="tag">Documentation</span></div></div>
 </div></section>
 
-<section id="achievements"><div class="sec-head"><span class="no">04</span><h2>Achievements</h2></div>
+<section class="reveal" id="achievements"><div class="sec-head"><span class="no">04</span><h2>Achievements</h2></div>
 <p class="sub">Recognition for research, competition and community work.</p>
 <div class="awards">
 <div class="award"><h3>🟢 NVIDIA Developer Program</h3><p>Official member of the NVIDIA Developer Program and NVIDIA 6G Developer Program (AI Aerial).</p></div>
@@ -159,7 +183,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 <img class="portrait" src="portrait-bw.jpg" alt="Harishwaran B" loading="lazy">
 </section>
 
-<section id="expo">
+<section class="reveal" id="expo">
   <div class="sec-head"><span class="no">05</span><h2>Project Expo</h2></div>
   <p class="expo-caption">"🤖 It listens. It speaks. It moves — no internet needed."</p>
   <p class="sub">Our offline voice-controlled robot at the <strong>CARE Open House Expo 2026</strong>. Speak a command and the robot recognises it fully offline with Vosk speech recognition, replies out loud with pyttsx3, and moves through an Arduino over serial — no cloud, no API keys. <a href="https://github.com/Harishwaran18/NLP-for-Robotics">View the NLP for Robotics repository ↗</a></p>
@@ -172,7 +196,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 </section>
 
 
-<section id="skincare">
+<section class="reveal" id="skincare">
   <div class="sec-head"><span class="no">06</span><h2>SkinCare AI Presentation</h2></div>
   <p class="expo-caption">"🩺 AI that cares, honestly."</p>
   <p class="sub">Presenting <strong>SkinCare AI</strong> — AI-assisted skin-health monitoring with 8-dimension symptom tracking, trigger analysis, treatment adherence, AI image screening with honest uncertainty, Green/Yellow/Red risk levels and doctor-friendly PDF reports. A screening and monitoring tool, never a diagnosis. Built with FastAPI, React and PyTorch. <a href="https://github.com/Harishwaran18/Skin-Diseases-Classification">View the Skin Diseases Classification repository ↗</a></p>
@@ -184,7 +208,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 </section>
 
 
-<section id="sih">
+<section class="reveal" id="sih">
   <div class="sec-head"><span class="no">07</span><h2>Smart India Hackathon 2026</h2></div>
   <p class="expo-caption">"🏆 Team Technical Troops, on stage with LiDAR."</p>
   <p class="sub">Leading <strong>Team Technical Troops</strong> at Smart India Hackathon 2026 — problem statement <strong>SIH26053: Adaptive Variable Resolution 2.5D LiDAR Mapping for Dynamic Environment Perception</strong>, theme Transportation &amp; Logistics. CPU-based variable-resolution mapping with depth-aware segmentation, built to perceive dynamic environments in real time. <a href="https://github.com/Harishwaran18/Fovea-Lidar">View the Fovea-Lidar repository ↗</a></p>
@@ -194,7 +218,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
   <div class="tags" style="margin-top:22px"><span class="tag">SIH 2026</span><span class="tag">Team Leader</span><span class="tag">LiDAR</span><span class="tag">2.5D Mapping</span><span class="tag">Transportation &amp; Logistics</span></div>
 </section>
 
-<section id="seminars">
+<section class="reveal" id="seminars">
   <div class="sec-head"><span class="no">08</span><h2>Seminars &amp; Presentations</h2></div>
   <p class="expo-caption">"🎤 Teaching what I build."</p>
   <p class="sub">Sharing knowledge beyond the lab — presenting technical topics to classmates and faculty, breaking down complex systems into clear, practical explanations.</p>
@@ -207,7 +231,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 </section>
 
 
-<section id="lab">
+<section class="reveal" id="lab">
   <div class="sec-head"><span class="no">09</span><h2>Lab Demonstrations &amp; Evaluations</h2></div>
   <p class="expo-caption">"🔬 Where theory meets the bench."</p>
   <p class="sub">Hands-on project demonstrations and faculty evaluations in the ECE laboratory at CARE College of Engineering — explaining working systems live, answering questions on design choices, and defending results with data.</p>
@@ -220,29 +244,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
 
 
-<section class="reveal">
-<p class="sec-tag">[ 07 ] · FAQ</p>
-<h2>Frequently Asked Questions</h2>
-<details><summary>Who is Harishwaran B?</summary><p>A pre-final year ECE student at CARE College of Engineering, Tiruchirappalli, specialising in embedded systems, automotive software, ADAS and robotics — ROS 2, C++17, STM32 and LiDAR.</p></details>
-<details><summary>What is his strongest project?</summary><p>The Autonomous Emergency Braking stack: 6 ROS 2 packages, LiDAR perception, EKF tracking, 50 Hz TTC state machine, CAN brake commands with rolling counters and CRC-8.</p></details>
-<details><summary>Has he led teams?</summary><p>Yes — Smart India Hackathon team leader in 2025 and 2026 (Team Technical Troops, SIH26053), seminar presenter and NSS event coordinator.</p></details>
-<details><summary>What roles is he looking for?</summary><p>Embedded Systems, Automotive Software, ADAS and Robotics roles and internships.</p></details>
-</section>
-
-<section class="reveal">
-<p class="sec-tag">[ 08 ] · CONSOLE</p>
-<h2>Try the terminal</h2>
-<p class="sub">Type <strong>help</strong> and press Enter.</p>
-<div class="terminal">
-<div id="termOut">harishwaran@portfolio:~$ welcome
-Type 'help' to see available commands.</div>
-<span class="prompt">➜</span> <input id="termIn" aria-label="Terminal input" autocomplete="off">
-</div>
-</section>
-
-
-
-<section id="contact-form"><div class="sec-head"><span class="no">10</span><h2>Contact Me</h2></div>
+<section class="reveal" id="contact-form"><div class="sec-head"><span class="no">10</span><h2>Contact Me</h2></div>
 <p class="sub">Have a role, internship or project in mind? Send a message — it opens in your email app, addressed to me.</p>
 <form class="contact-form" onsubmit="sendMail(event)">
 <label for="cf-name">Your name</label><input id="cf-name" required placeholder="Your name">
@@ -261,9 +263,10 @@ Type 'help' to see available commands.</div>
 <a class="btn" href="https://x.com/Harishwaran1826">Follow on X</a>
 </div></div>
 
-<footer><span>© 2026 Harishwaran B · Tiruchirappalli, Tamil Nadu, India</span><span>Hosted free on GitHub Pages</span></footer>
 </div>
+<div class="footer-band"><div class="wrap"><div class="foot-row"><span>© 2026 Harishwaran B · Tiruchirappalli, Tamil Nadu, India</span><span>Hosted free on GitHub Pages</span></div><div class="watermark">HARISHWARAN</div></div></div>
 <script>
 function sendMail(e){e.preventDefault();var n=document.getElementById('cf-name').value,s=document.getElementById('cf-subject').value,m=document.getElementById('cf-msg').value;location.href='mailto:harishwaran1826@gmail.com?subject='+encodeURIComponent(s)+'&body='+encodeURIComponent(m+'\n\n— '+n);}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("visible");io.unobserve(e.target);}});},{threshold:.08});document.querySelectorAll(".reveal").forEach(function(el){io.observe(el);});
 </script>
 </body></html>
