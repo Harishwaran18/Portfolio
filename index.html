@@ -77,6 +77,22 @@ footer{border-top:1px solid var(--line);margin-top:80px;padding:30px 0 44px;colo
 .nvidia-card p{color:#eef7dc;font-size:.95rem}
 .nvidia-card .nc-name{margin-top:28px;border-top:1px solid rgba(255,255,255,.45);padding-top:16px;display:flex;justify-content:space-between;font-size:.92rem}
 .nvidia-card .nc-name b{display:block;font-size:1.02rem}
+
+/* professional front */
+.hero{grid-template-columns:1.5fr .9fr;gap:64px;padding:88px 0 72px;align-items:center}
+.avail{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.85rem;font-weight:600;color:var(--muted);background:var(--soft)}
+.avail i{width:8px;height:8px;border-radius:50%;background:#16a34a;display:inline-block}
+.hero h1{font-size:clamp(2.6rem,5.4vw,4rem);margin:20px 0 16px}
+.hero .tagline{font-size:1.28rem;font-weight:600;color:var(--text);margin-bottom:14px}
+.cta{display:flex;gap:12px;margin-top:32px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 24px;border-radius:8px;font-weight:600;border:1px solid var(--line);color:var(--text);background:#fff}
+.btn.primary{background:var(--navy);color:#fff;border-color:var(--navy)}
+.btn:hover{text-decoration:none;border-color:#b6c0d1}
+.photo-wrap{position:relative}
+.photo{max-width:340px;border-radius:16px;box-shadow:0 20px 44px rgba(17,24,39,.16)}
+.photo-badge{position:absolute;left:-14px;bottom:22px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;box-shadow:0 12px 28px rgba(17,24,39,.14);font-size:.88rem}
+.photo-badge b{display:block}
+.photo-badge span{color:var(--muted)}
 </style></head><body>
 <header><div class="wrap nav">
 <a class="brand" href="#"><img src="profile.jpg" alt="Harishwaran B">Harishwaran B</a>
@@ -85,14 +101,19 @@ footer{border-top:1px solid var(--line);margin-top:80px;padding:30px 0 44px;colo
 </div></header>
 <div class="wrap">
 
+
 <div class="hero">
 <div>
-<p class="role">Embedded Systems · Automotive Software · ADAS</p>
+<span class="avail"><i></i>Available for internships &amp; roles</span>
 <h1>Harishwaran B</h1>
-<p class="lead">Pre-final year Electronics and Communication Engineering student at <strong>CARE College of Engineering</strong>, Tiruchirappalli. I build autonomous systems — <strong>ROS 2 LiDAR perception</strong>, a <strong>50 Hz emergency-braking stack</strong> with CAN safety logic, and <strong>STM32 firmware</strong>. Member of the <strong>NVIDIA Developer Program</strong>.</p>
-<div class="links"><a href="Harishwaran_B_Resume_Single_Page.pdf">Resume (PDF)</a><a href="https://github.com/Harishwaran18">GitHub</a><a href="https://www.linkedin.com/in/harishwaran-baskaran-b5364a252">LinkedIn</a><a href="https://x.com/Harishwaran1826">X</a><a href="mailto:harishwaran1826@gmail.com">harishwaran1826@gmail.com</a></div>
+<p class="tagline">Embedded Systems &amp; Automotive Software Engineer</p>
+<p class="lead">Pre-final year ECE student at <strong>CARE College of Engineering</strong>, Tiruchirappalli. I build autonomous systems — <strong>ROS 2 LiDAR perception</strong>, a <strong>50 Hz emergency-braking stack</strong> with CAN safety logic, and <strong>STM32 firmware</strong>. Member of the <strong>NVIDIA Developer Program</strong>.</p>
+<div class="cta"><a class="btn primary" href="#projects">View projects</a><a class="btn" href="Harishwaran_B_Resume_Single_Page.pdf">Download resume</a><a class="btn" href="#contact">Contact</a></div>
+<div class="links"><a href="https://github.com/Harishwaran18">GitHub</a><a href="https://www.linkedin.com/in/harishwaran-baskaran-b5364a252">LinkedIn</a><a href="https://x.com/Harishwaran1826">X</a><a href="mailto:harishwaran1826@gmail.com">harishwaran1826@gmail.com</a></div>
 </div>
-<div><img class="photo" src="profile.jpg" alt="Harishwaran B"><p class="caption">Tiruchirappalli, Tamil Nadu · Open to embedded, automotive and robotics internships and roles.</p></div>
+<div class="photo-wrap"><img class="photo" src="profile.jpg" alt="Harishwaran B">
+<div class="photo-badge"><b>🟢 NVIDIA Developer</b><span>Official Program Member</span></div>
+<p class="caption" style="margin-top:18px">Tiruchirappalli, Tamil Nadu, India</p></div>
 </div>
 
 <div class="facts">
