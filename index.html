@@ -104,6 +104,19 @@ footer{border-top:1px solid var(--line);margin-top:80px;padding:30px 0 44px;colo
 .arm-card p{color:#e0f4fb;font-size:.95rem}
 .arm-card .nc-name{margin-top:28px;border-top:1px solid rgba(255,255,255,.45);padding-top:16px;display:flex;justify-content:space-between;font-size:.92rem}
 .arm-card .nc-name b{display:block;font-size:1.02rem}
+.brand-card{color:#fff;border-radius:20px;padding:30px}
+.brand-card .nc-top{display:flex;align-items:center;gap:10px;font-weight:700}
+.brand-card .logo-chip{font-weight:800;background:#fff;border-radius:8px;padding:2px 9px;font-size:.95rem}
+.brand-card h3{font-size:1.9rem;line-height:1.15;margin:26px 0 8px;font-weight:750}
+.brand-card p{font-size:.95rem;opacity:.92}
+.brand-card .nc-name{margin-top:28px;border-top:1px solid rgba(255,255,255,.45);padding-top:16px;display:flex;justify-content:space-between;font-size:.92rem}
+.brand-card .nc-name b{display:block;font-size:1.02rem}
+.amd-card{background:linear-gradient(150deg,#f26522,#ed1c24 55%,#8f0f14);box-shadow:0 18px 40px rgba(237,28,36,.32)}
+.amd-card .logo-chip{color:#ed1c24}
+.google-card{background:linear-gradient(150deg,#6aa8ff,#4285f4 55%,#1a56c4);box-shadow:0 18px 40px rgba(66,133,244,.32)}
+.google-card .logo-chip{color:#4285f4}
+.armdev-card{background:linear-gradient(150deg,#0091bd,#005f7d 55%,#002b49);box-shadow:0 18px 40px rgba(0,43,73,.35)}
+.armdev-card .logo-chip{color:#0091bd}
 .program-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin:0 0 34px;max-width:980px}
 .program-card{background:#fff;border:1px solid #e5e7eb;border-top:4px solid #111827;border-radius:14px;padding:20px;box-shadow:0 6px 18px rgba(15,23,42,.05)}
 .program-card .pc-top{font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#6b7280}
@@ -250,12 +263,25 @@ footer{border-top:1px solid var(--line);margin-top:80px;padding:30px 0 44px;colo
 <h3>Arm Ambassador<br>Program</h3>
 <p>Ambassador · Arm architecture, embedded and edge computing community</p>
 <div class="nc-name"><span>Ambassador<b>Harishwaran B</b></span><span style="text-align:right">developer.arm.com</span></div>
+
+</div><div class="brand-card amd-card">
+<div class="nc-top"><span class="logo-chip">AMD</span> AMD Developer</div>
+<h3>AMD AI Developer<br>Program</h3>
+<p>Member · AI and accelerated computing developer community</p>
+<div class="nc-name"><span>Member<b>Harishwaran B</b></span><span style="text-align:right">amd.com</span></div>
 </div>
+<div class="brand-card google-card">
+<div class="nc-top"><span class="logo-chip">G</span> Google Developer</div>
+<h3>Google Developer<br>Program</h3>
+<p>Member · Google developer community and technologies</p>
+<div class="nc-name"><span>Member<b>Harishwaran B</b></span><span style="text-align:right">developers.google.com</span></div>
 </div>
-<div class="program-grid">
-<div class="program-card amd"><div class="pc-top">AMD Developer</div><h3>AMD AI Developer Program</h3><p>Member · AI and accelerated computing developer community.</p></div>
-<div class="program-card google"><div class="pc-top">Google Developer</div><h3>Google Developer Program</h3><p>Member · Google developer community and technologies.</p></div>
-<div class="program-card arm"><div class="pc-top">Arm Developer</div><h3>Arm Developer Program</h3><p>Member · Arm architecture, embedded and edge computing.</p></div>
+<div class="brand-card armdev-card">
+<div class="nc-top"><span class="logo-chip">arm</span> Arm Developer</div>
+<h3>Arm Developer<br>Program</h3>
+<p>Member · Arm architecture, embedded and edge computing</p>
+<div class="nc-name"><span>Member<b>Harishwaran B</b></span><span style="text-align:right">developer.arm.com</span></div>
+</div>
 </div>
 <ul class="awards">
 <li><h3>NVIDIA Developer Program</h3><p>Official member of the NVIDIA Developer Program and the NVIDIA 6G Developer Program (AI Aerial).</p></li>
