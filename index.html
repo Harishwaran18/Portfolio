@@ -95,6 +95,13 @@ footer{border-top:1px solid var(--line);margin-top:80px;padding:30px 0 44px;colo
 .nvidia-card p{color:#eef7dc;font-size:.95rem}
 .nvidia-card .nc-name{margin-top:28px;border-top:1px solid rgba(255,255,255,.45);padding-top:16px;display:flex;justify-content:space-between;font-size:.92rem}
 .nvidia-card .nc-name b{display:block;font-size:1.02rem}
+.program-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin:0 0 34px;max-width:980px}
+.program-card{background:#fff;border:1px solid #e5e7eb;border-top:4px solid #111827;border-radius:14px;padding:20px;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+.program-card .pc-top{font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#6b7280}
+.program-card h3{font-size:1.12rem;line-height:1.3;margin:10px 0 6px;color:#111827}
+.program-card p{font-size:.9rem;color:#4b5563;margin:0}
+.program-card.amd{border-top-color:#ed1c24}.program-card.google{border-top-color:#4285f4}
+.program-card.arm{border-top-color:#0091bd}.program-card.ambassador{border-top-color:#7c3aed}
 
 /* professional front */
 .hero{grid-template-columns:1.5fr .9fr;gap:64px;padding:88px 0 72px;align-items:center}
@@ -227,6 +234,12 @@ footer{border-top:1px solid var(--line);margin-top:80px;padding:30px 0 44px;colo
 <h3>NVIDIA Developer<br>Program</h3>
 <p>Official member · NVIDIA 6G Developer Program (AI Aerial)</p>
 <div class="nc-name"><span>Member<b>Harishwaran B</b></span><span style="text-align:right">developer.nvidia.com</span></div>
+</div>
+<div class="program-grid">
+<div class="program-card amd"><div class="pc-top">AMD Developer</div><h3>AMD AI Developer Program</h3><p>Member · AI and accelerated computing developer community.</p></div>
+<div class="program-card google"><div class="pc-top">Google Developer</div><h3>Google Developer Program</h3><p>Member · Google developer community and technologies.</p></div>
+<div class="program-card arm"><div class="pc-top">Arm Developer</div><h3>Arm Developer Program</h3><p>Member · Arm architecture, embedded and edge computing.</p></div>
+<div class="program-card ambassador"><div class="pc-top">Ambassador</div><h3>Ambassador Program</h3><p>Ambassador · representing and growing the developer community.</p></div>
 </div>
 <ul class="awards">
 <li><h3>NVIDIA Developer Program</h3><p>Official member of the NVIDIA Developer Program and the NVIDIA 6G Developer Program (AI Aerial).</p></li>
