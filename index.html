@@ -140,6 +140,55 @@ footer{border-top:1px solid var(--line);margin-top:80px;padding:30px 0 44px;colo
 .photo-badge{position:absolute;left:-14px;bottom:22px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;box-shadow:0 12px 28px rgba(17,24,39,.14);font-size:.88rem}
 .photo-badge b{display:block}
 .photo-badge span{color:var(--muted)}
+
+/* mobile fix 2027-01-01 */
+html,body{overflow-x:hidden}
+img{max-width:100%}
+.projects,.more-list,.gallery{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.skills{grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr))}
+.big-cards{grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
+@media(max-width:860px){
+ .hero{grid-template-columns:1fr;gap:36px;padding:48px 0 44px}
+ .photo-wrap{max-width:340px}
+ .photo-badge{left:12px}
+}
+@media(max-width:640px){
+ .wrap{padding:0 18px}
+ .nav{padding:12px 0;gap:8px;flex-wrap:nowrap}
+ .brand{font-size:.95rem;white-space:nowrap}
+ .brand img{width:30px;height:30px}
+ .nav nav{flex-wrap:nowrap;overflow-x:auto;gap:16px;font-size:.88rem;padding-bottom:2px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+ .nav nav::-webkit-scrollbar{display:none}
+ .nav nav a{white-space:nowrap}
+ .hero{padding:40px 0 36px;gap:30px}
+ .hero h1{font-size:2.35rem}
+ .hero .tagline{font-size:1.12rem}
+ .lead{font-size:1rem}
+ .cta{gap:10px;margin-top:24px}
+ .btn{padding:11px 18px;font-size:.94rem}
+ .links{gap:14px 18px;margin-top:22px;font-size:.92rem}
+ .links a{overflow-wrap:anywhere}
+ .photo-wrap{max-width:100%}
+ .photo{max-width:320px}
+ .caption{max-width:320px}
+ .facts{grid-template-columns:1fr 1fr}
+ .fact{padding:16px 14px}
+ .fact b{font-size:1.3rem}
+ section{padding:44px 0 4px;scroll-margin-top:64px}
+ h2{font-size:1.45rem}
+ .sub{margin-bottom:24px}
+ .proj{padding:20px}
+ .domain{margin-top:38px}
+ .gallery img{height:230px}
+ .big-cards{gap:16px}
+ .nvidia-card,.arm-card,.brand-card{padding:22px;border-radius:16px}
+ .nvidia-card h3,.arm-card h3,.brand-card h3{font-size:1.45rem;margin:18px 0 6px}
+ .nvidia-card .nc-name,.arm-card .nc-name,.brand-card .nc-name{margin-top:20px;gap:12px}
+ .domain-nav{gap:8px}
+ .domain-nav a{padding:6px 12px;font-size:.84rem}
+ footer{margin-top:52px}
+ input,textarea{font-size:16px}
+}
 </style></head><body>
 <header><div class="wrap nav">
 <a class="brand" href="#"><img src="profile.jpg" alt="Harishwaran B">Harishwaran B</a>
